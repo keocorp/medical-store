@@ -21,7 +21,9 @@ const CATEGORIAS = {
     refrigeracion: "Refrigeración",
     calentadores: "Calentadores de sangre",
     esterilizadores: "Esterilizadores de sobremesa",
-    "tecnologia-informacion": "Tecnología de la información"
+    "tecnologia-informacion": "Tecnología de la información",
+    psicomotricidad: "Psicomotricidad infantil",
+    "evaluacion-psicologica": "Evaluación psicológica"
 };
 
 /* true  = las cards y el modal muestran la marca (ej. "Frimed · PN45V")
@@ -527,6 +529,311 @@ const PRODUCTOS = [
             "CryptoChart permite compartir imágenes e informes mediante código QR como opción adicional",
             "AlertView ofrece alertas de texto seguras para teléfonos móviles como opción adicional"
         ]
+    },
+    /* ------------------- MEDSTEP Y PEARSON (29/11) ------------------ */
+    {
+        "id": "psi001",
+        "nuevo": true,
+        "nombre": "Módulo de psicomotricidad para niños de 1 a 3 años",
+        "marca": "Medstep",
+        "modelo": "PSI-001",
+        "categoria": "psicomotricidad",
+        "imagen": "/images/productos/medstep-psi-001.webp",
+        "ficha": "/assets/pdf/medstep-psi-001.pdf",
+        "etiquetaFicha": "Ficha técnica PSI-001 (PDF)",
+        "resumen": "Set de 7 piezas de espuma forrada para que los niños de 1 a 3 años trepen, gateen y mantengan el equilibrio con juego seguro. Las piezas se unen con velcro y se arman según la indicación del especialista.",
+        "specs": [
+            [
+                "Edad",
+                "De 1 a 3 años"
+            ],
+            [
+                "Medio hexágono con centro vacío",
+                "48 cm por lado, 30 cm de alto"
+            ],
+            [
+                "Colchoneta circular",
+                "50 cm de diámetro, 10 cm de alto"
+            ],
+            [
+                "Escalera de dos peldaños con velcro",
+                "48 cm por lado, 30 cm de alto"
+            ],
+            [
+                "Rampa con velcro",
+                "48 cm por lado, 30 cm de alto"
+            ],
+            [
+                "Onda con velcro",
+                "48 cm por lado, 30 cm de alto"
+            ],
+            [
+                "Colchoneta",
+                "100 × 50 × 15 cm"
+            ],
+            [
+                "Pelotas",
+                "100 unidades"
+            ]
+        ],
+        "caracteristicas": [
+            "Espuma de alta densidad ZebraParaíso 400",
+            "Forro de lino pesado, plastificado y lavable, con cierre de cremallera",
+            "Piezas con velcro para unirlas entre sí",
+            "Colores azul, verde, amarillo, rojo y naranja, combinables por pieza (opcional)",
+            "Medidas aproximadas, con tolerancia de ±5 %; otras características a pedido",
+            "Limpieza sin fibra metálica; no dejar líquidos ni aceites sobre la superficie"
+        ]
+    },
+    {
+        "id": "psi002",
+        "nuevo": true,
+        "nombre": "Módulo de psicomotricidad para niños de 3 años a más",
+        "marca": "Medstep",
+        "modelo": "PSI-002",
+        "categoria": "psicomotricidad",
+        "imagen": "/images/productos/medstep-psi-002.webp",
+        "ficha": "/assets/pdf/medstep-psi-002.pdf",
+        "etiquetaFicha": "Ficha técnica PSI-002 (PDF)",
+        "resumen": "Set de 18 piezas de espuma forrada para armar circuitos de psicomotricidad con niños de 3 años a más: escaleras, rampas, cubos, rodillos, postes y colchonetas que se unen con velcro.",
+        "specs": [
+            [
+                "Edad",
+                "De 3 años a más"
+            ],
+            [
+                "Escalera",
+                "60 × 60 cm"
+            ],
+            [
+                "Rodillos (2)",
+                "20 × 60 cm y 30 × 60 cm"
+            ],
+            [
+                "Cubos (2)",
+                "60 cm y 40 cm por lado"
+            ],
+            [
+                "Colchoneta",
+                "120 × 65 × 5 cm"
+            ],
+            [
+                "Cojín redondo quitamiedos",
+                "100 × 15 cm"
+            ],
+            [
+                "Cojín redondo",
+                "60 × 15 cm"
+            ],
+            [
+                "Postes (2)",
+                "120 × 20 cm y 70 × 15 × 20 cm"
+            ],
+            [
+                "Rampas (2)",
+                "90 × 60 cm y 70 × 40 cm"
+            ],
+            [
+                "Rampa ondulada",
+                "90 × 60 cm"
+            ],
+            [
+                "Triángulos (2)",
+                "60 × 50 × 60 cm y 50 × 50 × 15 cm"
+            ],
+            [
+                "Semicírculo",
+                "60 × 30 × 120 cm"
+            ],
+            [
+                "Cilindro",
+                "30 cm de diámetro × 120 cm de largo"
+            ],
+            [
+                "Soporte en forma de U",
+                "60 × 30 × 60 cm"
+            ]
+        ],
+        "caracteristicas": [
+            "Espuma de alta densidad ZebraParaíso 400",
+            "Forro de lino pesado, plastificado y lavable, con cierre de cremallera",
+            "Piezas con velcro para unirlas entre sí",
+            "Colores azul, verde, amarillo, rojo y naranja, combinables por pieza (opcional)",
+            "Medidas aproximadas, con tolerancia de ±5 %; otras características a pedido",
+            "Limpieza sin fibra metálica; no dejar líquidos ni aceites sobre la superficie"
+        ]
+    },
+    {
+        "id": "psi003",
+        "nuevo": true,
+        "nombre": "Módulo de psicomotricidad para bebés menores de 12 meses",
+        "marca": "Medstep",
+        "modelo": "PSI-003",
+        "categoria": "psicomotricidad",
+        "imagen": "/images/productos/medstep-psi-003.webp",
+        "ficha": "/assets/pdf/medstep-psi-003.pdf",
+        "etiquetaFicha": "Ficha técnica PSI-003 (PDF)",
+        "resumen": "Set de 8 piezas de espuma forrada y de poca altura para estimular el gateo, el rolado y las primeras posturas de los bebés menores de 12 meses, con superficies suaves y lavables.",
+        "specs": [
+            [
+                "Edad",
+                "Menores de 12 meses"
+            ],
+            [
+                "Rectángulo",
+                "120 × 50 × 20 cm"
+            ],
+            [
+                "Módulo de 4 ondas pequeñas",
+                "120 × 50 × 20 cm"
+            ],
+            [
+                "Rampa",
+                "50 × 20 cm"
+            ],
+            [
+                "Módulo forma valle",
+                "50 × 20 cm"
+            ],
+            [
+                "Rampa cuarto de luna",
+                "50 × 20 cm"
+            ],
+            [
+                "Cilindro",
+                "60 × 20 cm"
+            ],
+            [
+                "Soporte para cilindro",
+                "60 × 20 cm"
+            ],
+            [
+                "Colchoneta",
+                "120 × 65 × 10 cm"
+            ]
+        ],
+        "caracteristicas": [
+            "Espuma de alta densidad ZebraParaíso 400",
+            "Forro de lino pesado, plastificado y lavable, con cierre de cremallera",
+            "Piezas con velcro para unirlas entre sí",
+            "Colores azul, verde, amarillo, rojo y naranja, combinables por pieza (opcional)",
+            "Medidas aproximadas, con tolerancia de ±5 %; otras características a pedido",
+            "Limpieza sin fibra metálica; no dejar líquidos ni aceites sobre la superficie"
+        ]
+    },
+    {
+        "id": "wppsi4",
+        "nuevo": true,
+        "nombre": "Escala de inteligencia de Wechsler para preescolar y primaria",
+        "marca": "Pearson",
+        "modelo": "WPPSI-IV",
+        "categoria": "evaluacion-psicologica",
+        "imagen": "/images/productos/pearson-wppsi-iv.webp",
+        "ficha": "/assets/pdf/pearson-wppsi-iv.pdf",
+        "etiquetaFicha": "Folleto WPPSI-IV (PDF)",
+        "resumen": "Cuarta edición de la escala de Wechsler para evaluar la capacidad cognitiva de niños de 2 años y 6 meses a 7 años y 7 meses. Incorpora pruebas de velocidad de procesamiento y un índice de memoria de trabajo.",
+        "specs": [
+            [
+                "Edad de aplicación",
+                "De 2 años 6 meses a 7 años 7 meses (2:6 a 7:7)"
+            ],
+            [
+                "Edición",
+                "4.ª edición"
+            ],
+            [
+                "Novedades",
+                "Pruebas de velocidad de procesamiento e índice de memoria de trabajo"
+            ]
+        ],
+        "caracteristicas": [
+            "Cuadernos de estímulos reorganizados para facilitar su uso",
+            "Material manipulativo en formato lúdico para niños",
+            "Cajas más resistentes y fáciles de guardar",
+            "Confirmar el contenido del juego y la disponibilidad al cotizar"
+        ]
+    },
+    {
+        "id": "wisc5",
+        "nuevo": true,
+        "nombre": "Escala de inteligencia de Wechsler para niños",
+        "marca": "Pearson",
+        "modelo": "WISC-V",
+        "categoria": "evaluacion-psicologica",
+        "imagen": "/images/productos/pearson-wisc-v.webp",
+        "ficha": "/assets/pdf/pearson-wisc-v.pdf",
+        "etiquetaFicha": "Folleto WISC-V (PDF)",
+        "resumen": "Quinta edición de la escala de Wechsler para evaluar la aptitud intelectual de niños y adolescentes de 6 a 16 años, en papel y lápiz, con corrección manual o en línea en Q-global.",
+        "specs": [
+            [
+                "Edad de aplicación",
+                "De 6:0 a 16:11 años"
+            ],
+            [
+                "Clasificación",
+                "C"
+            ],
+            [
+                "Tiempo de aplicación",
+                "Unos 65 min (10 pruebas principales) o 48 min (7 pruebas para el CI total)"
+            ],
+            [
+                "Formato",
+                "Papel y lápiz"
+            ],
+            [
+                "Corrección",
+                "Manual y en línea en Q-global (opcional)"
+            ]
+        ],
+        "caracteristicas": [
+            "Juego completo: manual técnico y de interpretación, manual de aplicación y corrección, cuadernillo de anotación, cuadernos de estímulos 1 y 2 y cuadernillos de respuestas 1 y 2",
+            "Plantillas de corrección para Búsqueda de símbolos, Claves y Cancelación",
+            "Caja con 9 cubos bicolores y 2 lápices sin goma",
+            "Incluye 25 usos de corrección en línea en Q-global"
+        ]
+    },
+    {
+        "id": "wais4",
+        "nuevo": true,
+        "nombre": "Escala de inteligencia de Wechsler para adultos",
+        "marca": "Pearson",
+        "modelo": "WAIS-IV",
+        "categoria": "evaluacion-psicologica",
+        "imagen": "/images/productos/pearson-wais-iv.webp",
+        "resumen": "Cuarta edición de la escala de Wechsler para evaluar la capacidad cognitiva general de personas de 16 a 90 años, de aplicación individual. Juego completo en maletín, en adaptación española.",
+        "specs": [
+            [
+                "Edad de aplicación",
+                "De 16 a 90 años"
+            ],
+            [
+                "Aplicación",
+                "Individual"
+            ],
+            [
+                "Tiempo de aplicación",
+                "Entre 60 y 90 minutos"
+            ],
+            [
+                "Clasificación",
+                "C"
+            ],
+            [
+                "Adaptación española",
+                "Dpto. I+D Pearson Clinical & Talent Assessment (septiembre de 2012)"
+            ],
+            [
+                "Presentación",
+                "Juego completo en maletín"
+            ]
+        ],
+        "caracteristicas": [
+            "Incluye manual de aplicación y corrección y manual técnico y de interpretación",
+            "Cuadernos de estímulos 1 y 2",
+            "Cuadernillo de anotación (25 unidades) y cuadernillos de respuestas 1 y 2 (25 unidades cada uno)",
+            "Plantilla de corrección y cubos"
+        ]
     }
 ];
 
@@ -556,6 +863,12 @@ const DATOS_CLAVE = {
     sa232x: "Cámara de 16 litros",
     novapacs: "Visualización 3D y 4D",
     novaris: "Integración HL7",
+    psi001: "7 piezas · de 1 a 3 años",
+    psi002: "18 piezas · de 3 años a más",
+    psi003: "8 piezas · menores de 12 meses",
+    wppsi4: "De 2:6 a 7:7 años",
+    wisc5: "De 6 a 16 años",
+    wais4: "De 16 a 90 años",
 };
 PRODUCTOS.forEach((p) => { p.datoClave = p.datoClave || DATOS_CLAVE[p.id] || ""; });
 

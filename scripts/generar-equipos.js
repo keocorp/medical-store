@@ -89,7 +89,25 @@ const COMPROMISOS_SOFTWARE = [
     [COMPROMISOS[2][0], "Alcance, soporte y condiciones según cotización"],
     COMPROMISOS[3],
 ];
-const compromisosDe = (p) => (p.categoria === "tecnologia-informacion" ? COMPROMISOS_SOFTWARE : COMPROMISOS);
+/* Módulos de psicomotricidad: no requieren instalación; medidas y colores a pedido. */
+const COMPROMISOS_PSICOMOTRICIDAD = [
+    [icono('<path d="M4 7h16M4 12h10M4 17h7"/>'), "Medidas y colores a pedido"],
+    [COMPROMISOS[2][0], "Garantía y entrega según cotización"],
+    COMPROMISOS[3],
+];
+/* Pruebas psicológicas: material de uso profesional, sin instalación ni garantía de equipo. */
+const COMPROMISOS_EVALUACION = [
+    [COMPROMISOS[1][0], "Para profesionales de la psicología"],
+    [COMPROMISOS[2][0], "Contenido y disponibilidad según cotización"],
+    COMPROMISOS[3],
+];
+const COMPROMISOS_POR_CATEGORIA = {
+    "tecnologia-informacion": [COMPROMISOS_SOFTWARE, "Condiciones del software"],
+    psicomotricidad: [COMPROMISOS_PSICOMOTRICIDAD, "Condiciones del módulo"],
+    "evaluacion-psicologica": [COMPROMISOS_EVALUACION, "Condiciones de la prueba"],
+};
+const compromisosDe = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [COMPROMISOS])[0];
+const etiquetaCompromisos = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [, "Incluido con el equipo"])[1];
 
 /* --- Página de un equipo ------------------------------------------------ */
 function pagina(p) {
@@ -181,11 +199,11 @@ ${encabezado}
                         <p class="equipo-resumen">${esc(p.resumen)}</p>
                         <div class="equipo-actions">
                             <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener">${iconoWhatsApp()} Cotizar por WhatsApp</a>
-                            <a class="btn equipo-secondary" href="${esc(p.ficha)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaFicha || "Ficha técnica (PDF)")}</a>
+                            ${p.ficha ? `<a class="btn equipo-secondary" href="${esc(p.ficha)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaFicha || "Ficha técnica (PDF)")}</a>` : ""}
                             ${p.catalogo ? `<a class="btn equipo-secondary" href="${esc(p.catalogo)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaCatalogo || "Catálogo (PDF)")}</a>` : ""}
                         </div>
                         <button class="quote-toggle quote-toggle--link" type="button" data-cotizar="${p.id}" aria-pressed="false">Añadir a mi lista para cotizar varios equipos</button>
-                        <ul class="equipo-incluye" aria-label="${p.categoria === "tecnologia-informacion" ? "Condiciones del software" : "Incluido con el equipo"}">
+                        <ul class="equipo-incluye" aria-label="${etiquetaCompromisos(p)}">
 ${compromisosDe(p).map(([icono, texto]) => `                            <li>${icono}${texto}</li>`).join("\n")}
                         </ul>
                         <p class="equipo-note">Confirma con nuestro equipo la configuración, disponibilidad y condiciones de entrega antes de tu pedido.</p>

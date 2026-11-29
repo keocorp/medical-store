@@ -4344,7 +4344,10 @@ header .dropbtn.active::after {
   outline-offset: 3px;
 }
 .equipo-card-marca {
-  margin: 0;
+  /* Empuja marca y dato clave al pie del cuerpo: quedan alineados en la fila
+     aunque los títulos ocupen distinto número de líneas. */
+  margin: auto 0 0;
+  padding-top: 4px;
   font-size: 0.82rem;
   line-height: 1.4;
   color: var(--muted);

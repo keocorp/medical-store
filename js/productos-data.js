@@ -735,7 +735,7 @@ const PRODUCTOS = [
         "specs": [
             [
                 "Edad de aplicación",
-                "De 2 años 6 meses a 7 años 7 meses (2:6 a 7:7)"
+                "De 2 años y 6 meses a 7 años y 7 meses"
             ],
             [
                 "Edición",
@@ -767,7 +767,7 @@ const PRODUCTOS = [
         "specs": [
             [
                 "Edad de aplicación",
-                "De 6:0 a 16:11 años"
+                "De 6 años a 16 años y 11 meses"
             ],
             [
                 "Clasificación",
@@ -866,7 +866,7 @@ const DATOS_CLAVE = {
     psi001: "7 piezas · de 1 a 3 años",
     psi002: "18 piezas · de 3 años a más",
     psi003: "8 piezas · menores de 12 meses",
-    wppsi4: "De 2:6 a 7:7 años",
+    wppsi4: "De 2½ a 7½ años",
     wisc5: "De 6 a 16 años",
     wais4: "De 16 a 90 años",
 };

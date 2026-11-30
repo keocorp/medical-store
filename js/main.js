@@ -314,7 +314,7 @@ if (contenedorCatalogo && contenedorFiltros) {
     document.getElementById("restablecer-catalogo")?.addEventListener("click", () => {
         buscadorEquipos.value = ""; actualizarBorrar();
         aplicarFiltro("all");
-        history.replaceState(null, "", location.pathname + location.search);
+        history.replaceState(null, "", location.pathname);
         buscadorEquipos.focus();
     });
     /* Botones generados desde CATEGORIAS */
@@ -340,6 +340,9 @@ if (contenedorCatalogo && contenedorFiltros) {
         const hash = window.location.hash.replace("#", "");
         aplicarFiltro(Object.hasOwn(CATEGORIAS, hash) ? hash : "all");
     };
+    /* Búsqueda que llega desde el buscador del encabezado (?q=…). */
+    const buscadoEnURL = new URLSearchParams(window.location.search).get("q");
+    if (buscadoEnURL && buscadorEquipos) { buscadorEquipos.value = buscadoEnURL.slice(0, 80); actualizarBorrar(); }
     filtroDesdeURL();
     window.addEventListener("hashchange", filtroDesdeURL);
 }

@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/site.css?v=20261130e">
+    <link rel="stylesheet" href="/css/site.css?v=20261130f">
 
 </head>
 
@@ -30,10 +30,11 @@
     <!-- HEADER -->
     <header>
         <div class="container nav">
-            <div class="logo-container">
+            <a href="/" class="logo-container" aria-label="Medical Healthcare, ir al inicio">
                 <img src="/images/logo-medical.webp" alt="Logo Medical Healthcare" class="logo-img" width="300" height="275">
                 <span class="logo-text">Medical Healthcare</span>
-            </div>
+            </a>
+            <form class="header-busqueda" action="/productos.html" method="get" role="search"><label class="sr-only" for="buscar-sitio">Buscar equipo, marca o modelo</label><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="buscar-sitio" type="search" name="q" placeholder="Buscar equipo, marca o modelo" autocomplete="off" maxlength="80"></form>
             <nav aria-label="Navegación principal">
                 <a href="/">Inicio</a>
                 <a href="/about.html">Acerca</a>
@@ -69,8 +70,8 @@
     </a>
 
     <!-- JS -->
-    <script src="/js/productos-data.js?v=20261130e"></script>
-    <script src="/js/main.js?v=20261130e"></script>
+    <script src="/js/productos-data.js?v=20261130f"></script>
+    <script src="/js/main.js?v=20261130f"></script>
 </body>
 
 </html>

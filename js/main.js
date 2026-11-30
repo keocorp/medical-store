@@ -161,6 +161,21 @@ function crearCard(p) {
 
 function mostrarProductos(contenedor, lista) {
     contenedor.innerHTML = lista.map(crearCard).join("");
+    contenedor.classList.add("cargado");
+}
+
+/* Al cambiar de filtro, las tarjetas nuevas entran escalonadas en vez de
+   aparecer de golpe. Solo las que se ven; sin movimiento si se pidió reducirlo. */
+function animarEntradaTarjetas(contenedor) {
+    if (!contenedor.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let i = 0;
+    contenedor.querySelectorAll('.equipo-card').forEach((card) => {
+        if (card.getBoundingClientRect().top > window.innerHeight) return;
+        card.animate([
+            { opacity: 0, transform: 'translateY(12px) scale(.985)' },
+            { opacity: 1, transform: 'none' }
+        ], { duration: 420, delay: Math.min(i++, 8) * 45, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'backwards' });
+    });
 }
 
 /* --------------------------------------------------------------------------
@@ -313,6 +328,7 @@ if (contenedorCatalogo && contenedorFiltros) {
         if (!btn) return;
 
         aplicarFiltro(btn.dataset.filter);
+        animarEntradaTarjetas(contenedorCatalogo);
         /* Mantiene la URL sincronizada para que el menú "Productos" siempre funcione */
         const hash = btn.dataset.filter === "all" ? "" : `#${btn.dataset.filter}`;
         history.replaceState(null, "", window.location.pathname + window.location.search + hash);
@@ -374,15 +390,17 @@ if ('IntersectionObserver' in window && !movimientoReducido.matches) {
     const apariciones = new IntersectionObserver((entradas) => {
         entradas.forEach(({isIntersecting, target}) => {
             if (!isIntersecting) return;
-            /* Parte siempre visible: solo un desplazamiento corto, sin desvanecer. */
-            if (!movimientoReducido.matches) target.animate([
-                {transform: 'translateY(14px)'},
-                {transform: 'translateY(0)'}
-            ], {duration: 560, easing: 'cubic-bezier(0.16, 1, 0.3, 1)'});
+            if (movimientoReducido.matches) { apariciones.unobserve(target); return; }
+            /* Rejillas: cada elemento entra escalonado. Nunca parte invisible. */
+            const hijos = target.matches('.line-grid, .compromisos-grid') ? [...target.children] : [target];
+            hijos.forEach((el, i) => el.animate([
+                {opacity: .35, transform: 'translateY(22px)'},
+                {opacity: 1, transform: 'translateY(0)'}
+            ], {duration: 640, delay: Math.min(i, 8) * 70, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'backwards'}));
             apariciones.unobserve(target);
         });
     }, {threshold: .08});
-    document.querySelectorAll('.section-heading, .line-grid, .digital-grid, .faq-layout, .vm-card').forEach(el => apariciones.observe(el));
+    document.querySelectorAll('.section-heading, .line-grid, .digital-grid, .faq-layout, .vm-card, .compromisos-grid, .contact-grid').forEach(el => apariciones.observe(el));
     movimientoReducido.addEventListener('change', ({matches}) => {
         if (matches) document.getAnimations().forEach(animation => animation.cancel());
     });
@@ -494,8 +512,15 @@ document.addEventListener('click', e => {
     if (elegir) {
         const id = elegir.dataset.cotizar;
         if (!buscarProducto(id)) return;
-        seleccionCotizacion.has(id) ? seleccionCotizacion.delete(id) : seleccionCotizacion.set(id, 1);
+        const agregado = !seleccionCotizacion.has(id);
+        agregado ? seleccionCotizacion.set(id, 1) : seleccionCotizacion.delete(id);
         actualizarCotizacion();
+        if (agregado) {
+            /* Confirmación visual: rebote del botón y salto del acceso flotante. */
+            const reiniciar = (el, clase) => { el.classList.remove(clase); void el.offsetWidth; el.classList.add(clase); };
+            if (elegir.classList.contains('quote-toggle')) reiniciar(elegir, 'acaba-de-entrar');
+            reiniciar(accesoCotizacion, 'salta');
+        }
     }
     const cantidad = e.target.closest('[data-cantidad]');
     if (cantidad && seleccionCotizacion.has(cantidad.dataset.id)) {
@@ -592,6 +617,16 @@ document.addEventListener('click', e => {
             boton.textContent = textoBoton;
         }
     });
+})();
+
+/* Cabecera: logo algo más chico y sombra más marcada al bajar. */
+(function () {
+    const cabecera = document.querySelector('header');
+    if (!cabecera) return;
+    let pendiente = false;
+    const revisar = () => { cabecera.classList.toggle('con-scroll', window.scrollY > 24); pendiente = false; };
+    window.addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } }, { passive: true });
+    revisar();
 })();
 
 /* Línea de pulso del inicio: se dibuja cuando entra en pantalla. */

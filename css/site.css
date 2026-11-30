@@ -4862,3 +4862,204 @@ header .dropbtn[aria-expanded="true"] span {
 @container (max-width: 500px) {
   .contact-form .form-row { grid-template-columns: 1fr; }
 }
+
+/* --------------------------------------------------------------------------
+   Efectos (30/11): entrada de portada, apariciones, cotización, filtros y
+   cabecera. Todo se apaga con «reducir movimiento».
+   -------------------------------------------------------------------------- */
+header .logo-img {
+  transform-origin: left center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  header,
+  header .logo-img {
+    transition:
+      box-shadow 0.3s ease,
+      transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  /* Portada: el titular y la foto solo se desplazan (nunca invisibles, para no
+     retrasar el LCP); el resto aparece escalonado. */
+  .js .portada-copy h1,
+  .js .portada-destacado {
+    animation: portada-sube 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .js .portada-destacado {
+    animation-delay: 0.08s;
+  }
+  .js .portada-lead,
+  .js .portada-actions,
+  .js .portada-destacado-info {
+    animation: portada-aparece 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .js .portada-lead {
+    animation-delay: 0.12s;
+  }
+  .js .portada-actions {
+    animation-delay: 0.22s;
+  }
+  .js .portada-destacado-info {
+    animation-delay: 0.3s;
+  }
+  @keyframes portada-sube {
+    from {
+      transform: translateY(18px);
+    }
+  }
+  @keyframes portada-aparece {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+  /* Botón «Cotizar» de la tarjeta: confirma con un pequeño rebote. */
+  .quote-toggle.acaba-de-entrar {
+    animation: cotizar-rebote 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .quote-toggle.acaba-de-entrar .qt-ok path {
+    stroke-dasharray: 24;
+    stroke-dashoffset: 24;
+    animation: check-draw 0.4s 0.05s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  }
+  @keyframes cotizar-rebote {
+    40% {
+      transform: scale(1.08);
+    }
+  }
+  /* Acceso flotante «Ver cotización»: salta al sumar un equipo. */
+  .quote-access.salta {
+    animation: acceso-salta 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  @keyframes acceso-salta {
+    35% {
+      transform: translateY(-6px) scale(1.04);
+    }
+  }
+}
+/* Cabecera al bajar: logo algo más chico y sombra más marcada. No cambia la
+   altura real, así el contenido no salta. */
+header.con-scroll {
+  box-shadow: 0 8px 24px rgba(28, 110, 164, 0.13);
+}
+header.con-scroll .logo-img {
+  transform: scale(0.84);
+}
+
+/* Siluetas de equipos (30/11): fotos reales en gris muy tenue detrás de la
+   portada y de los compromisos, para que no se vean vacías. Decorativas: no
+   reciben clics y en pantallas angostas se quitan para no estorbar al texto. */
+.portada,
+.compromisos {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.portada::before,
+.portada::after,
+.compromisos::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: center / contain no-repeat;
+  filter: grayscale(1);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.portada::before {
+  left: -120px;
+  bottom: -200px;
+  width: 420px;
+  height: 560px;
+  background-image: url(/images/productos/pn45v.webp);
+  opacity: 0.06;
+}
+.portada::after {
+  left: 36%;
+  top: -40px;
+  width: 520px;
+  height: 420px;
+  background-image: url(/images/productos/poleax.webp);
+  opacity: 0.07;
+}
+.compromisos::after {
+  right: -150px;
+  top: -120px;
+  width: 360px;
+  height: 360px;
+  background-image: url(/images/productos/dl-d2mini.webp);
+  opacity: 0.08;
+}
+@media (max-width: 900px) {
+  .portada::before,
+  .compromisos::after {
+    display: none;
+  }
+  .portada::after {
+    left: auto;
+    right: -140px;
+    top: -60px;
+    width: 340px;
+    height: 280px;
+    opacity: 0.05;
+  }
+}
+
+/* Insignias «Nuevo» y «En promoción» (30/11): sello blanco con sombra e ícono
+   (estrella para Nuevo, etiqueta de precio para Promoción). */
+.product-badge.badge-new,
+.product-badge.badge-promo {
+  gap: 6px;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px 6px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px #e3eaee,
+    0 4px 12px -6px rgba(20, 48, 63, 0.25);
+}
+.product-badge.badge-new {
+  color: #0f7a55;
+  --icono-insignia: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z'/%3E%3C/svg%3E");
+}
+.product-badge.badge-promo {
+  color: #a4500a;
+  --icono-insignia: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z'/%3E%3Ccircle cx='7.5' cy='7.5' r='1.5'/%3E%3C/svg%3E");
+}
+.product-badge.badge-new::before,
+.product-badge.badge-promo::before {
+  width: 14px;
+  height: 14px;
+  border-radius: 0;
+  background: currentColor;
+  -webkit-mask: var(--icono-insignia) center / contain no-repeat;
+  mask: var(--icono-insignia) center / contain no-repeat;
+}
+@media (max-width: 650px) {
+  .product-badge.badge-new,
+  .product-badge.badge-promo {
+    padding: 4px 8px 4px 6px;
+    font-size: 0.7rem;
+  }
+  .product-badge.badge-new::before,
+  .product-badge.badge-promo::before {
+    width: 12px;
+    height: 12px;
+  }
+}
+/* Dentro de la tarjeta destacada el sello va plano (sin sombra), para no
+   apilar una tarjeta dentro de otra. */
+.portada-destacado .product-badge.badge-new,
+.portada-destacado .product-badge.badge-promo {
+  box-shadow: none;
+  background: #fdf6ec;
+}
+.portada-destacado .product-badge.badge-new {
+  background: #eef8f3;
+}
+/* Catálogo: reserva el alto mientras JavaScript dibuja las tarjetas, para que
+   el pie de página no aparezca y luego salte hacia abajo (CLS). */
+#catalogo:not(.cargado) {
+  min-height: 100vh;
+}

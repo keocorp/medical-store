@@ -24,6 +24,9 @@
     # /index.html -> /  (evita dos direcciones para la misma página)
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
     RewriteRule ^index\.html$ / [L,R=301]
+
+    # Escalas Wechsler: desde el 04/12 se muestran como «Test» (antes «Pearson»)
+    RewriteRule ^equipos/pearson-(wppsi-iv|wisc-v|wais-iv)\.html$ https://medicalhealthcare.com.pe/equipos/test-$1.html [L,R=301]
 </IfModule>
 
 # --- Página de error propia --------------------------------------------------

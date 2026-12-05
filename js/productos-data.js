@@ -23,7 +23,8 @@ const CATEGORIAS = {
     esterilizadores: "Esterilizadores de sobremesa",
     "tecnologia-informacion": "Tecnología de la información",
     psicomotricidad: "Psicomotricidad infantil",
-    "evaluacion-psicologica": "Evaluación psicológica"
+    "evaluacion-psicologica": "Evaluación psicológica",
+    "desarrollo-infantil": "Evaluación del desarrollo infantil"
 };
 
 /* true  = las cards y el modal muestran la marca (ej. "Frimed · PN45V")
@@ -725,11 +726,11 @@ const PRODUCTOS = [
         "id": "wppsi4",
         "nuevo": true,
         "nombre": "Escala de inteligencia de Wechsler para preescolar y primaria",
-        "marca": "Pearson",
+        "marca": "Test",
         "modelo": "WPPSI-IV",
         "categoria": "evaluacion-psicologica",
-        "imagen": "/images/productos/pearson-wppsi-iv.webp",
-        "ficha": "/assets/pdf/pearson-wppsi-iv.pdf",
+        "imagen": "/images/productos/test-wppsi-iv.webp",
+        "ficha": "/assets/pdf/test-wppsi-iv.pdf",
         "etiquetaFicha": "Folleto WPPSI-IV (PDF)",
         "resumen": "Cuarta edición de la escala de Wechsler para evaluar la capacidad cognitiva de niños de 2 años y 6 meses a 7 años y 7 meses. Incorpora pruebas de velocidad de procesamiento y un índice de memoria de trabajo.",
         "specs": [
@@ -757,11 +758,11 @@ const PRODUCTOS = [
         "id": "wisc5",
         "nuevo": true,
         "nombre": "Escala de inteligencia de Wechsler para niños",
-        "marca": "Pearson",
+        "marca": "Test",
         "modelo": "WISC-V",
         "categoria": "evaluacion-psicologica",
-        "imagen": "/images/productos/pearson-wisc-v.webp",
-        "ficha": "/assets/pdf/pearson-wisc-v.pdf",
+        "imagen": "/images/productos/test-wisc-v.webp",
+        "ficha": "/assets/pdf/test-wisc-v.pdf",
         "etiquetaFicha": "Folleto WISC-V (PDF)",
         "resumen": "Quinta edición de la escala de Wechsler para evaluar la aptitud intelectual de niños y adolescentes de 6 a 16 años, en papel y lápiz, con corrección manual o en línea en Q-global.",
         "specs": [
@@ -797,10 +798,10 @@ const PRODUCTOS = [
         "id": "wais4",
         "nuevo": true,
         "nombre": "Escala de inteligencia de Wechsler para adultos",
-        "marca": "Pearson",
+        "marca": "Test",
         "modelo": "WAIS-IV",
         "categoria": "evaluacion-psicologica",
-        "imagen": "/images/productos/pearson-wais-iv.webp",
+        "imagen": "/images/productos/test-wais-iv.webp",
         "resumen": "Cuarta edición de la escala de Wechsler para evaluar la capacidad cognitiva general de personas de 16 a 90 años, de aplicación individual. Juego completo en maletín, en adaptación española.",
         "specs": [
             [
@@ -821,7 +822,7 @@ const PRODUCTOS = [
             ],
             [
                 "Adaptación española",
-                "Dpto. I+D Pearson Clinical & Talent Assessment (septiembre de 2012)"
+                "Septiembre de 2012"
             ],
             [
                 "Presentación",
@@ -833,6 +834,181 @@ const PRODUCTOS = [
             "Cuadernos de estímulos 1 y 2",
             "Cuadernillo de anotación (25 unidades) y cuadernillos de respuestas 1 y 2 (25 unidades cada uno)",
             "Plantilla de corrección y cubos"
+        ]
+    },
+    /* ------------- MEDSTEP: DESARROLLO INFANTIL (04/12) ------------- */
+    {
+        "id": "tepsi001",
+        "nuevo": true,
+        "nombre": "Batería TEPSI para evaluación psicomotora infantil",
+        "marca": "Medstep",
+        "modelo": "TEPSI-001",
+        "categoria": "desarrollo-infantil",
+        "imagen": "/images/productos/medstep-tepsi-001.webp",
+        "ficha": "/assets/pdf/medstep-tepsi-001.pdf",
+        "etiquetaFicha": "Ficha técnica TEPSI-001 (PDF)",
+        "resumen": "Materiales manipulativos, cuadernillo de láminas y hojas de registro para que profesionales evalúen la coordinación, el lenguaje y la motricidad infantil con el test TEPSI. Todo en un estuche de transporte.",
+        "specs": [
+            [
+                "Cuadernillo",
+                "17 láminas impresas"
+            ],
+            [
+                "Hojas de registro",
+                "100 unidades"
+            ],
+            [
+                "Cubos de madera",
+                "12, de 2,5 cm por lado"
+            ],
+            [
+                "Tableros de barras",
+                "2, de 20 cm por lado, con barras fijas y sueltas"
+            ],
+            [
+                "Tablero de madera",
+                "10 × 15 cm, con 3 agujeros"
+            ],
+            [
+                "Bolsas de tela",
+                "4, de 15 × 10 cm, rellenas de arena y de esponja"
+            ],
+            [
+                "Estuche de tela",
+                "15 × 10 cm, con 2 ojales y 2 botones"
+            ],
+            [
+                "Cuadrados de papel",
+                "6, de 10 cm, azul, amarillo y rojo"
+            ],
+            [
+                "Otros",
+                "2 vasos, pelota de tenis, 2 lápices N.º 2, 2 agujas de lana de punta roma, hilo de nylon de 200 cm, 4 cordones y 4 globos"
+            ]
+        ],
+        "caracteristicas": [
+            "Evalúa coordinación, lenguaje y motricidad",
+            "Para uso de profesionales capacitados, según el protocolo del test",
+            "Estuche de transporte para tener todo ordenado en la sesión",
+            "Dimensiones y colores sujetos a disponibilidad de stock"
+        ]
+    },
+    {
+        "id": "tap001",
+        "nuevo": true,
+        "nombre": "Batería TAP para evaluación del desarrollo infantil",
+        "marca": "Medstep",
+        "modelo": "TAP-001",
+        "categoria": "desarrollo-infantil",
+        "imagen": "/images/productos/medstep-tap-001.webp",
+        "resumen": "Conjunto de materiales para aplicar el Test Abreviado Peruano (TAP) a niñas y niños de 1 a 30 meses: juguetes, estímulos visuales y auditivos, cartilla e instructivo, en un estuche de transporte.",
+        "specs": [
+            [
+                "Edad",
+                "De 1 a 30 meses"
+            ],
+            [
+                "Cartilla",
+                "A3 horizontal, con divisiones de 1 a 30 meses"
+            ],
+            [
+                "Instructivo",
+                "Instructivo de aplicación del test TAP"
+            ],
+            [
+                "Hojas de registro",
+                "50, en block sin espiral"
+            ],
+            [
+                "Espejos",
+                "2, de 40 × 40 cm con marco de madera"
+            ],
+            [
+                "Linternas LED",
+                "2, de aluminio, con pilas AA"
+            ],
+            [
+                "Cubos",
+                "8, de madera roja, 2,5 cm"
+            ],
+            [
+                "Juguetes",
+                "Juguete con ruedas, 2 carritos, 2 sonajas, 2 vástagos con aros, 2 pelotas de 10 cm y 2 campanillas"
+            ],
+            [
+                "Material gráfico",
+                "2 libros de figuras A4, 500 hojas A4 y 2 juegos de plumones"
+            ],
+            [
+                "Otros",
+                "Pañal de tela, 1 kg de frijoles o maíz, 2 cajas de cartón y 2 frascos con tapa"
+            ]
+        ],
+        "caracteristicas": [
+            "Evalúa áreas motora, de coordinación, lenguaje y social",
+            "Para uso de profesionales capacitados, según el protocolo del test",
+            "Estuche de transporte para tener todo ordenado en la sesión",
+            "Juguetes, linternas, sonajas y campanillas sujetos a disponibilidad de stock"
+        ]
+    },
+    {
+        "id": "eedp001",
+        "nuevo": true,
+        "nombre": "Batería EEDP para evaluación del desarrollo psicomotor",
+        "marca": "Medstep",
+        "modelo": "EEDP-001",
+        "categoria": "desarrollo-infantil",
+        "imagen": "/images/productos/medstep-eedp-001.webp",
+        "ficha": "/assets/pdf/medstep-eedp-001.pdf",
+        "etiquetaFicha": "Ficha técnica EEDP-001 (PDF)",
+        "resumen": "Materiales para aplicar la Escala de Evaluación del Desarrollo Psicomotor (EEDP) en niños de 0 a 24 meses, en un estuche de transporte para la sesión de evaluación.",
+        "specs": [
+            [
+                "Edad",
+                "De 0 a 24 meses"
+            ],
+            [
+                "Protocolos EEDP",
+                "10 unidades"
+            ],
+            [
+                "Cubos de madera",
+                "10, rojos, de 2,5 cm por lado"
+            ],
+            [
+                "Argolla roja",
+                "12 cm de diámetro, con cordel de 50 cm"
+            ],
+            [
+                "Campanilla",
+                "Metal o bronce, 4 cm de diámetro"
+            ],
+            [
+                "Cuchara de plástico",
+                "19 cm, roja o azul"
+            ],
+            [
+                "Palos",
+                "2, de 40 cm × 1 cm"
+            ],
+            [
+                "Botella",
+                "4 a 4½ cm de alto, 4 cm de diámetro"
+            ],
+            [
+                "Pañal de tela",
+                "Blanco, 35 × 35 cm"
+            ],
+            [
+                "Otros",
+                "Pastilla polivitamínica, 10 hojas oficio, 4 crayolas y dibujo termolaminado de una muñeca"
+            ]
+        ],
+        "caracteristicas": [
+            "Evalúa áreas motora, de coordinación, lenguaje y social",
+            "Para uso de profesionales capacitados, según el protocolo de la escala",
+            "Estuche de transporte para tener todo ordenado en la sesión",
+            "Dimensiones y colores sujetos a disponibilidad de stock"
         ]
     }
 ];
@@ -869,6 +1045,9 @@ const DATOS_CLAVE = {
     wppsi4: "De 2½ a 7½ años",
     wisc5: "De 6 a 16 años",
     wais4: "De 16 a 90 años",
+    tepsi001: "Cuadernillo de 17 láminas",
+    tap001: "De 1 a 30 meses",
+    eedp001: "De 0 a 24 meses",
 };
 PRODUCTOS.forEach((p) => { p.datoClave = p.datoClave || DATOS_CLAVE[p.id] || ""; });
 

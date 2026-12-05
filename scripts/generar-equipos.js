@@ -101,10 +101,17 @@ const COMPROMISOS_EVALUACION = [
     [COMPROMISOS[2][0], "Contenido y disponibilidad según cotización"],
     COMPROMISOS[3],
 ];
+/* Baterías de desarrollo infantil: kits de evaluación, componentes según stock. */
+const COMPROMISOS_DESARROLLO = [
+    [COMPROMISOS[1][0], "Para profesionales capacitados"],
+    [COMPROMISOS[2][0], "Componentes y colores según stock"],
+    COMPROMISOS[3],
+];
 const COMPROMISOS_POR_CATEGORIA = {
     "tecnologia-informacion": [COMPROMISOS_SOFTWARE, "Condiciones del software"],
     psicomotricidad: [COMPROMISOS_PSICOMOTRICIDAD, "Condiciones del módulo"],
     "evaluacion-psicologica": [COMPROMISOS_EVALUACION, "Condiciones de la prueba"],
+    "desarrollo-infantil": [COMPROMISOS_DESARROLLO, "Condiciones de la batería"],
 };
 const compromisosDe = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [COMPROMISOS])[0];
 const etiquetaCompromisos = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [, "Incluido con el equipo"])[1];

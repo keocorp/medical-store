@@ -5164,3 +5164,16 @@ header .logo-img {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
+
+/* Menú Productos: en pantallas bajas se desplaza en vez de cortarse. */
+header .dropdown .dropdown-content {
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
+}
+@media (max-width: 1000px) {
+  header .dropdown .dropdown-content {
+    max-height: calc(100vh - 160px);
+    max-height: calc(100dvh - 160px);
+    overscroll-behavior: contain;
+  }
+}

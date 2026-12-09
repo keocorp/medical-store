@@ -107,7 +107,14 @@ const COMPROMISOS_DESARROLLO = [
     [COMPROMISOS[2][0], "Componentes y colores según stock"],
     COMPROMISOS[3],
 ];
+/* Monitores EDAN: instalación y garantía aún sin confirmar por la empresa. */
+const COMPROMISOS_MONITORES = [
+    [COMPROMISOS[0][0], "Instalación y capacitación según cotización"],
+    [COMPROMISOS[2][0], "Garantía y accesorios según cotización"],
+    COMPROMISOS[3],
+];
 const COMPROMISOS_POR_CATEGORIA = {
+    monitorizacion: [COMPROMISOS_MONITORES, "Condiciones del monitor"],
     "tecnologia-informacion": [COMPROMISOS_SOFTWARE, "Condiciones del software"],
     psicomotricidad: [COMPROMISOS_PSICOMOTRICIDAD, "Condiciones del módulo"],
     "evaluacion-psicologica": [COMPROMISOS_EVALUACION, "Condiciones de la prueba"],
@@ -120,7 +127,7 @@ const etiquetaCompromisos = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [,
 function pagina(p) {
     const url = DOMINIO + urlEquipo(p);
     const categoria = CATEGORIAS[p.categoria];
-    const titulo = `${nombreCompleto(p)}: ${p.nombre.charAt(0).toLowerCase() + p.nombre.slice(1)} en Perú | Medical Healthcare`;
+    const titulo = `${p.tituloSEO || `${nombreCompleto(p)}: ${p.nombre.charAt(0).toLowerCase() + p.nombre.slice(1)} en Perú`} | Medical Healthcare`;
     const descripcion = recortar(`${nombreCompleto(p)}. ${p.resumen}`, 158);
     const mensaje = `Hola, quisiera una cotización del equipo ${p.nombre} — ${nombreCompleto(p)}. ¿Podrían indicarme disponibilidad y condiciones?`;
     const whatsapp = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
@@ -140,7 +147,7 @@ function pagina(p) {
             url,
             inLanguage: "es-PE",
             primaryImageOfPage: { "@type": "ImageObject", url: abs(p.imagen) },
-            about: { "@type": "Thing", name: `${p.nombre} ${nombreCompleto(p)}`, description: p.resumen },
+            about: { "@type": "Thing", name: `${p.nombre} ${nombreCompleto(p)}`, ...(p.alias.length ? { alternateName: p.alias } : {}), description: p.resumen },
             publisher: { "@type": "Organization", name: "Medical Healthcare", url: DOMINIO + "/" },
         },
         {
@@ -230,6 +237,7 @@ ${p.specs.map(([k, v]) => `                            <tr><th scope="row">${esc
 ${p.caracteristicas.filter((c) => !/^Confirmar/.test(c)).map((c) => `                            <li>${esc(c)}</li>`).join("\n")}
                         </ul>
                         ${p.caracteristicas.filter((c) => /^Confirmar/.test(c)).map((c) => `<p class="equipo-aviso">${esc(c)}.</p>`).join("")}
+                        ${p.alias.length ? `<p class="equipo-alias"><b>También lo buscan como:</b> ${esc(p.alias.join(", "))}.</p>` : ""}
                     </section>
                 </div>
             </div>

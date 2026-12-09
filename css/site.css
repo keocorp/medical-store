@@ -3296,6 +3296,12 @@ footer .footer-grid p {
 .equipo-actions .btn-icon {
   margin-right: 6px;
 }
+.equipo-alias {
+  margin-top: 18px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
 .equipo-note {
   margin: 16px 0 0;
   font-size: 0.8rem;
@@ -5141,5 +5147,20 @@ header .logo-img {
 @media (max-width: 768px) {
   header .logo-img {
     height: 44px;
+  }
+}
+
+/* Líneas del inicio: divisiones completas con cualquier número de tarjetas. */
+.catalog-lines .line-grid {
+  overflow: hidden;
+}
+.catalog-lines .line-grid > a:nth-child(n) {
+  margin: 0 -1px -1px 0;
+  border: 0 solid var(--line);
+  border-width: 0 1px 1px 0;
+}
+@media (min-width: 1101px) {
+  .catalog-lines .line-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }

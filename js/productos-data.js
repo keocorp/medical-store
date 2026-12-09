@@ -17,6 +17,7 @@
    y en el menú "Productos" (productos.html#clave). */
 const CATEGORIAS = {
     anestesia: "Anestesia",
+    monitorizacion: "Monitorización del paciente",
     laboratorio: "Laboratorio",
     refrigeracion: "Refrigeración",
     calentadores: "Calentadores de sangre",
@@ -1010,6 +1011,191 @@ const PRODUCTOS = [
             "Estuche de transporte para tener todo ordenado en la sesión",
             "Dimensiones y colores sujetos a disponibilidad de stock"
         ]
+    },
+    /* ------------- EDAN: MONITORIZACIÓN DEL PACIENTE (09/12) ------------- */
+    {
+        "id": "edancx",
+        "nuevo": true,
+        "nombre": "Monitor de paciente preconfigurado",
+        "marca": "EDAN",
+        "modelo": "Serie CX",
+        "modeloDetalle": "Modelos CX10, CX12 y CX15",
+        "categoria": "monitorizacion",
+        "imagen": "/images/productos/edan-serie-cx.webp",
+        "ficha": "/assets/pdf/edan-serie-cx.pdf",
+        "etiquetaFicha": "Folleto Serie CX (PDF, inglés)",
+        "resumen": "Monitor multiparámetro para la cabecera del paciente y el traslado dentro del hospital, en tres tamaños de pantalla. Mide ECG, presión no invasiva y SpO₂, con CO₂ EDAN G2.",
+        "specs": [
+            [
+                "Uso",
+                "Cabecera del paciente y traslado dentro del hospital"
+            ],
+            [
+                "Pantalla",
+                "CX10: 10.1 pulgadas; CX12: 13.3 pulgadas; CX15: 15.6 pulgadas"
+            ],
+            [
+                "Resolución",
+                "CX10: 1024 × 600; CX12 y CX15: 1920 × 1080"
+            ],
+            [
+                "ECG",
+                "3/5 derivaciones; 6/12 opcionales. Detecta hasta 33 tipos de arritmia"
+            ],
+            [
+                "Presión no invasiva (NIBP)",
+                "Medición en 15 segundos con iFAST"
+            ],
+            [
+                "SpO₂",
+                "iMAT, resistente al movimiento y a la baja perfusión"
+            ],
+            [
+                "CO₂",
+                "EDAN G2 (flujo lateral), muestreo desde 50 ml/min"
+            ],
+            [
+                "Conectividad",
+                "Wi-Fi de 5G y HDMI"
+            ],
+            [
+                "Montaje",
+                "Soporte de pared o soporte rodante MT-206 de liberación rápida"
+            ]
+        ],
+        "caracteristicas": [
+            "Control por gestos en la pantalla",
+            "Diseño portátil y sin ventilador, que acumula menos polvo",
+            "Materiales compatibles con hasta 31 desinfectantes comunes",
+            "SpO₂ y presión no invasiva medidas a la vez en la misma extremidad",
+            "Apoyo para punción venosa",
+            "Confirmar los parámetros y accesorios incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "edaniv",
+        "nuevo": true,
+        "nombre": "Monitor de paciente modular",
+        "marca": "EDAN",
+        "modelo": "Serie iV",
+        "modeloDetalle": "Modelos iV12, iV15 e iV17",
+        "categoria": "monitorizacion",
+        "imagen": "/images/productos/edan-serie-iv.webp",
+        "ficha": "/assets/pdf/edan-serie-iv.pdf",
+        "etiquetaFicha": "Folleto Serie iV (PDF, inglés)",
+        "resumen": "Monitor multiparámetro modular para UCI, unidad coronaria y sala de operaciones. Los módulos se conectan y funcionan al instante, para sumar parámetros según el paciente, e integra el iV100 de transporte.",
+        "specs": [
+            [
+                "Uso",
+                "UCI, unidad coronaria y sala de operaciones"
+            ],
+            [
+                "Pantalla",
+                "iV12: 13.3 pulgadas; iV15: 15.6 pulgadas; iV17: 18.5 pulgadas"
+            ],
+            [
+                "Resolución",
+                "1920 × 1080, antirreflejo, con ángulo de visión de 170°"
+            ],
+            [
+                "ECG",
+                "3/5 derivaciones; 6/12 opcionales"
+            ],
+            [
+                "Parámetros básicos",
+                "ECG, respiración, SpO₂, presión no invasiva y temperatura"
+            ],
+            [
+                "Presión invasiva (IBP)",
+                "Hasta 8 canales, opcional"
+            ],
+            [
+                "Gasto cardíaco continuo",
+                "PresCCO, mínimamente invasivo, opcional"
+            ],
+            [
+                "Anestesia",
+                "Gases anestésicos (AG), BIS y NMT, opcionales"
+            ],
+            [
+                "Otros módulos",
+                "CO₂, rSO₂ y EEG, opcionales"
+            ],
+            [
+                "Conectividad",
+                "Central de monitoreo por cable o Wi-Fi, e historia clínica electrónica por HL7"
+            ],
+            [
+                "Protección",
+                "IP22 contra agua y polvo"
+            ]
+        ],
+        "caracteristicas": [
+            "Módulos de conexión directa (plug & play)",
+            "El iV100 se inserta en la ranura de módulos: al terminar el traslado no se pierden datos del paciente",
+            "Puntajes clínicos EWS, GCS y SOFA en el propio monitor",
+            "Presión arterial continua no invasiva (CNBP)",
+            "Brillo automático, control por gestos y diseño sin ventilador",
+            "Confirmar los módulos y parámetros incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "iv100",
+        "nuevo": true,
+        "nombre": "Monitor de transporte de pacientes",
+        "marca": "EDAN",
+        "modelo": "iV100",
+        "categoria": "monitorizacion",
+        "imagen": "/images/productos/edan-iv100.webp",
+        "ficha": "/assets/pdf/edan-iv100.pdf",
+        "etiquetaFicha": "Folleto iV100 (PDF, inglés)",
+        "resumen": "Monitor compacto de 1.5 kg para traslados dentro y fuera del hospital, en ambulancia terrestre o aérea. También funciona como monitor de cabecera y como módulo de la Serie iV.",
+        "specs": [
+            [
+                "Uso",
+                "Transporte, cabecera del paciente y módulo de la Serie iV"
+            ],
+            [
+                "Pantalla",
+                "5.5 pulgadas táctil, 1280 × 720"
+            ],
+            [
+                "Peso",
+                "1.5 kg"
+            ],
+            [
+                "Batería",
+                "Hasta 11 horas"
+            ],
+            [
+                "Resistencia",
+                "IP44 y caídas de hasta 1.2 m"
+            ],
+            [
+                "Normas de transporte",
+                "EN 1789 (ambulancia) y EN 13718-1 (ambulancia aérea)"
+            ],
+            [
+                "ECG",
+                "3/5/6/12 derivaciones"
+            ],
+            [
+                "Otros parámetros",
+                "SpO₂, presión no invasiva, temperatura, presión invasiva (IBP), gasto cardíaco (C.O.) y CO₂, según configuración"
+            ],
+            [
+                "Conectividad",
+                "Redes por cable e inalámbricas; central de monitoreo e historia clínica electrónica"
+            ]
+        ],
+        "caracteristicas": [
+            "Se conecta solo al entrar en la cobertura de la central de monitoreo",
+            "Guarda los datos si la red falla y los reenvía al recuperar la conexión",
+            "Se puede usar con una pantalla externa de grado médico",
+            "Brillo automático y control por gestos",
+            "Amplía sus parámetros con módulos adicionales",
+            "Confirmar los parámetros y accesorios incluidos al cotizar"
+        ]
     }
 ];
 
@@ -1048,12 +1234,36 @@ const DATOS_CLAVE = {
     tepsi001: "Cuadernillo de 17 láminas",
     tap001: "De 1 a 30 meses",
     eedp001: "De 0 a 24 meses",
+    edancx: "Pantallas de 10.1 a 15.6 pulgadas",
+    edaniv: "Módulos según el paciente",
+    iv100: "1.5 kg · batería de hasta 11 h",
 };
 PRODUCTOS.forEach((p) => { p.datoClave = p.datoClave || DATOS_CLAVE[p.id] || ""; });
+
+/* Palabras clave: otros nombres con los que la gente busca cada equipo.
+   - alias: se muestran en la ficha ("También lo buscan como") y sirven en el buscador.
+   - titulo: título de la página para Google (sin el nombre de la empresa).
+   Solo nombres reales del equipo o de su uso; nada de listas repetidas. */
+const PALABRAS_CLAVE = {
+    edancx: { titulo: "Monitor multiparámetro EDAN CX10, CX12 y CX15 en Perú", alias: ["monitor multiparámetro", "monitor de signos vitales", "monitor de cabecera", "monitor de hospitalización"] },
+    edaniv: { titulo: "Monitor modular para UCI EDAN iV12, iV15 e iV17 en Perú", alias: ["monitor multiparámetro modular", "monitor para UCI", "monitor para sala de operaciones", "monitor de cuidados intensivos"] },
+    iv100: { titulo: "Monitor de transporte EDAN iV100 para ambulancia en Perú", alias: ["monitor de traslado", "monitor portátil de signos vitales", "monitor para ambulancia", "monitor multiparámetro portátil"] },
+    wppsi4: { titulo: "Test WPPSI-IV en Perú: escala Wechsler de 2 a 7 años", alias: ["test de inteligencia para niños", "prueba de CI preescolar", "test Wechsler preescolar", "WPPSI 4"] },
+    wisc5: { titulo: "Test WISC-V en Perú: escala Wechsler de 6 a 16 años", alias: ["test de inteligencia para niños y adolescentes", "prueba de coeficiente intelectual (CI)", "test Wechsler para niños", "WISC 5"] },
+    wais4: { titulo: "Test WAIS-IV en Perú: escala Wechsler para adultos", alias: ["test de inteligencia para adultos", "prueba de coeficiente intelectual (CI)", "test Wechsler para adultos", "WAIS 4"] },
+    tepsi001: { titulo: "Batería TEPSI en Perú: test de desarrollo psicomotor", alias: ["test TEPSI", "test de desarrollo psicomotor", "kit TEPSI", "maletín TEPSI"] },
+    tap001: { titulo: "Batería TAP en Perú: Test Abreviado Peruano, 1 a 30 meses", alias: ["test TAP", "Test Abreviado Peruano", "Test Peruano del Desarrollo", "kit TAP para CRED"] },
+    eedp001: { titulo: "Batería EEDP en Perú: desarrollo psicomotor de 0 a 24 meses", alias: ["test EEDP", "Escala de Evaluación del Desarrollo Psicomotor", "kit EEDP", "maletín EEDP"] },
+    psi001: { titulo: "Módulo de psicomotricidad de 1 a 3 años en Perú | Medstep", alias: ["material de psicomotricidad", "módulos de espuma para niños", "estimulación temprana", "gimnasio infantil de espuma"] },
+    psi002: { titulo: "Módulo de psicomotricidad de 3 años a más en Perú | Medstep", alias: ["circuito de psicomotricidad", "módulos de espuma para niños", "figuras de espuma", "terapia psicomotriz"] },
+    psi003: { titulo: "Módulo de psicomotricidad para bebés en Perú | Medstep", alias: ["estimulación temprana para bebés", "módulos de espuma para bebés", "material de estimulación temprana"] }
+};
+PRODUCTOS.forEach((p) => { const k = PALABRAS_CLAVE[p.id] || {}; p.alias = k.alias || []; p.tituloSEO = k.titulo || ""; });
 
 /* Líneas con página propia (generadas por scripts/generar-equipos.js).
    Las que no figuran aquí siguen abriendo el catálogo con su filtro. */
 const PAGINAS_LINEA = {
+    monitorizacion: "/lineas/monitores-de-paciente.html",
     refrigeracion: "/lineas/refrigeradores-para-farmacia-y-laboratorio.html",
     calentadores: "/lineas/calentadores-de-sangre-e-infusion.html",
     esterilizadores: "/lineas/autoclaves-de-sobremesa.html",

@@ -8,6 +8,30 @@
    - compromisos: false oculta la franja de instalación/garantía.
    ========================================================================== */
 module.exports = {
+    monitorizacion: {
+        titulo: "Monitores de paciente multiparámetro en Perú | EDAN",
+        h1: "Monitores de paciente",
+        descripcion: "Monitores de paciente EDAN: Serie CX preconfigurada, Serie iV modular para UCI e iV100 de transporte. Compara modelos y cotiza en Lima y todo el Perú.",
+        intro: [
+            "Monitores multiparámetro EDAN para seguir los signos vitales del paciente en hospitalización, UCI, sala de operaciones y traslados.",
+            "Hay tres opciones: la Serie CX, preconfigurada y con tres tamaños de pantalla; la Serie iV, modular, que suma parámetros según el paciente; y el iV100, de 1.5 kg, para transporte.",
+        ],
+        comparar: ["Uso", "Pantalla", "ECG", "Conectividad"],
+        criterios: [
+            ["Área donde se usará", "Para cabecera y hospitalización general, la Serie CX. Para UCI, unidad coronaria o sala de operaciones, la Serie iV. Para ambulancia y traslados, el iV100."],
+            ["Preconfigurado o modular", "La Serie CX llega con sus parámetros definidos. En la Serie iV agregas módulos, como presión invasiva, gasto cardíaco o gases anestésicos, sin cambiar de monitor."],
+            ["Continuidad en el traslado", "El iV100 se inserta en la ranura de módulos de la Serie iV. Al llegar a la cama, el monitoreo sigue sin perder los datos del traslado."],
+            ["Tamaño de pantalla", "Va desde 5.5 pulgadas en el iV100 hasta 18.5 pulgadas en el iV17. Considera la distancia desde la que el personal leerá los valores."],
+        ],
+        faq: [
+            ["¿Qué mide un monitor multiparámetro?", "Muestra varios signos vitales a la vez: ECG, saturación de oxígeno (SpO₂) y presión no invasiva. Según el modelo y la configuración, también temperatura, CO₂ o presión invasiva."],
+            ["¿Cuál conviene para UCI?", "La Serie iV: admite hasta 8 canales de presión invasiva y módulos opcionales de gasto cardíaco, BIS, NMT y gases anestésicos."],
+            ["¿Cuál sirve para ambulancia?", "El iV100. Cumple las normas EN 1789 y EN 13718-1 para ambulancia terrestre y aérea, resiste caídas de hasta 1.2 m y su batería dura hasta 11 horas."],
+            ["¿Se conectan a una central de monitoreo?", "La Serie iV y el iV100 se conectan a una central de monitoreo y a la historia clínica electrónica. Revisamos contigo la compatibilidad antes de cotizar."],
+        ],
+        compromisos: false,
+    },
+
     refrigeracion: {
         titulo: "Refrigeradores para farmacia y laboratorio en Perú | Frimed",
         h1: "Refrigeradores para farmacia y laboratorio",

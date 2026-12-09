@@ -50,6 +50,7 @@ function iconoCategoria(clave) {
     const trazos = {
         all: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
         anestesia: '<rect x="4" y="3" width="12" height="10" rx="2"/><path d="M7 8h2l1-2 2 4 1-2h1M10 13v6M5 21v-2h12v2M16 7h3v9h-3"/>',
+        monitorizacion: '<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M5 11h3l2-4 3 8 2-4h4M9 21h6"/>',
         laboratorio: '<path d="M9 3h6M10 3v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 16h10"/>',
         refrigeracion: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 9h14M8 5v1M8 12v4"/>',
         calentadores: '<path d="M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0c0-5-5-9-7-13Z M9 15a3 3 0 0 0 3 3"/>',
@@ -65,7 +66,8 @@ function iconoCategoria(clave) {
 
 /* Íconos de categoría en "Nuestras líneas" (inicio), tomados del mismo set. */
 document.querySelectorAll(".line-grid > a").forEach((a) => {
-    const clave = a.hash.slice(1);
+    const ruta = new URL(a.href).pathname;
+    const clave = a.hash.slice(1) || Object.keys(PAGINAS_LINEA).find((k) => PAGINAS_LINEA[k] === ruta);
     if (CATEGORIAS[clave]) a.insertAdjacentHTML("afterbegin", `<i class="line-icon">${iconoCategoria(clave)}</i>`);
 });
 document.querySelectorAll(".dropdown-content").forEach((menu) => {
@@ -276,7 +278,7 @@ function aplicarFiltro(categoria) {
     categoriaActual = categoria;
     const palabras = normalizarBusqueda(buscadorEquipos?.value || "").split(/\s+/).filter(Boolean);
     const lista = PRODUCTOS.filter((p) => {
-        const texto = normalizarBusqueda([p.nombre, p.marca, p.modelo, CATEGORIAS[p.categoria], p.datoClave].join(" "));
+        const texto = normalizarBusqueda([p.nombre, p.marca, p.modelo, CATEGORIAS[p.categoria], p.datoClave, p.modeloDetalle, ...(p.alias || [])].join(" "));
         return (categoria === "all" || p.categoria === categoria) && palabras.every((palabra) => texto.includes(palabra));
     });
     mostrarProductos(contenedorCatalogo, lista);

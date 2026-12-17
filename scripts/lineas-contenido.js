@@ -34,11 +34,11 @@ module.exports = {
     },
 
     refrigeracion: {
-        titulo: "Refrigeradores para farmacia y laboratorio en Perú | Frimed",
+        titulo: "Refrigeradores para farmacia, laboratorio y medicamentos en Perú | Frimed",
         h1: "Refrigeradores para farmacia y laboratorio",
-        descripcion: "Refrigeradores Frimed para farmacia y laboratorio de 150 a 1,400 litros, de +2 °C a +12 °C (FP30V/2: hasta +15 °C). Cotiza en Lima y todo el Perú.",
+        descripcion: "Refrigeradores médicos Frimed para farmacia, laboratorio y hospital, de 150 a 1,400 litros y de +2 °C a +12 °C. Compara los 5 modelos y cotiza en todo el Perú.",
         intro: [
-            "Refrigeradores Frimed para conservar medicamentos, reactivos y otros productos que requieren cadena de frío, con control digital de temperatura entre +2 °C y +12 °C según el modelo (el FP30V/2 llega hasta +15 °C en cada compartimento).",
+            "Refrigeradores médicos Frimed, también llamados refrigeradoras o neveras para medicamentos. Conservan medicamentos, reactivos y otros productos que requieren cadena de frío, con control digital de temperatura entre +2 °C y +12 °C según el modelo (el FP30V/2 llega hasta +15 °C en cada compartimento).",
             "Hay cinco modelos: desde 150 litros para una farmacia pequeña hasta 1,400 litros para farmacias hospitalarias y almacenes. Todos tienen puerta de vidrio, estantes de acero inoxidable regulables y gas refrigerante R290.",
         ],
         comparar: ["Capacidad", "Rango de temperatura", "Estantes", "Dimensiones externas (A×P×H)", "Potencia"],
@@ -51,6 +51,8 @@ module.exports = {
         faq: [
             ["¿Qué rango de temperatura manejan?", "De +2 °C a +12 °C, preajustados a +4 °C. En el FP30V/2 cada compartimento llega hasta +15 °C."],
             ["¿Cuál conviene para una farmacia pequeña?", "El FS15V (150 litros) ocupa poco espacio. Si necesitas un estante más, el FS20V ofrece 200 litros con la misma base de 60 × 60 cm."],
+            ["¿En qué se diferencia de una refrigeradora doméstica?", "Está hecha para conservar medicamentos y reactivos: control digital de temperatura entre +2 °C y +12 °C, preajustado a +4 °C, puerta de vidrio para ver el contenido sin abrir y estantes de acero inoxidable regulables."],
+            ["¿Cuál conviene para la farmacia de un hospital?", "El AF140V: 1,400 litros con dos puertas de vidrio, pensado para farmacias hospitalarias y almacenes que manejan grandes volúmenes de medicamentos. Para un laboratorio o una farmacia mediana, el PN45V de 450 litros."],
             ["¿Tienen modelos de gran capacidad?", "Sí. El PN45V tiene 450 litros y el AF140V, con dos puertas de vidrio, 1,400 litros para farmacias hospitalarias y almacenes."],
         ],
         cotizar: { titulo: "Para cotizar tu refrigeradora para farmacia", texto: "Envíanos estos datos y te recomendamos el modelo:", lista: ["Volumen que necesitas almacenar, en litros", "Espacio útil: ancho, fondo y alto del lugar", "Acceso de entrega: ancho de puertas, pasillos o escaleras", "Destino (farmacia, laboratorio o almacén) y ciudad"] },

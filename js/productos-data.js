@@ -1256,6 +1256,11 @@ const PALABRAS_CLAVE = {
     eedp001: { titulo: "Batería EEDP en Perú: desarrollo psicomotor de 0 a 24 meses", alias: ["test EEDP", "Escala de Evaluación del Desarrollo Psicomotor", "kit EEDP", "maletín EEDP"] },
     psi001: { titulo: "Módulo de psicomotricidad de 1 a 3 años en Perú | Medstep", alias: ["material de psicomotricidad", "módulos de espuma para niños", "estimulación temprana", "gimnasio infantil de espuma"] },
     psi002: { titulo: "Módulo de psicomotricidad de 3 años a más en Perú | Medstep", alias: ["circuito de psicomotricidad", "módulos de espuma para niños", "figuras de espuma", "terapia psicomotriz"] },
+    pn45v: { titulo: "Refrigerador de 450 litros para farmacia y laboratorio en Perú | Frimed PN45V", alias: ["refrigerador de laboratorio", "refrigeradora para farmacia", "nevera para medicamentos", "refrigerador farmacéutico"] },
+    fs15v: { titulo: "Refrigeradora para farmacia de 150 litros en Perú | Frimed FS15V", alias: ["nevera pequeña para medicamentos", "refrigeradora para farmacia", "refrigerador farmacéutico"] },
+    fs20v: { titulo: "Refrigeradora para farmacia de 200 litros en Perú | Frimed FS20V", alias: ["nevera para medicamentos", "refrigeradora para farmacia", "refrigerador farmacéutico"] },
+    af140v: { titulo: "Refrigerador de 1,400 litros para farmacia hospitalaria en Perú | Frimed AF140V", alias: ["refrigerador para hospital", "refrigerador de dos puertas para medicamentos", "refrigerador farmacéutico de gran capacidad"] },
+    fp30v2: { titulo: "Refrigerador de dos compartimentos 150 + 150 litros en Perú | Frimed FP30V/2", alias: ["refrigerador combinado para farmacia", "refrigerador de doble temperatura", "nevera para medicamentos"] },
     psi003: { titulo: "Módulo de psicomotricidad para bebés en Perú | Medstep", alias: ["estimulación temprana para bebés", "módulos de espuma para bebés", "material de estimulación temprana"] }
 };
 PRODUCTOS.forEach((p) => { const k = PALABRAS_CLAVE[p.id] || {}; p.alias = k.alias || []; p.tituloSEO = k.titulo || ""; });

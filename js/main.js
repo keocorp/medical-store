@@ -600,7 +600,7 @@ document.addEventListener('click', e => {
         try {
             const r = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
             if (!r.ok) throw new Error(String(r.status));
-            medirEvento("formulario_enviado", { equipos: form.querySelector('[name="equipos_cotizacion"]')?.value ? "si" : "no", plazo: form.querySelector("#plazo")?.value || "" });
+            medirEvento("generate_lead", { linea: "general", equipos: form.querySelector('[name="equipos_cotizacion"]')?.value ? "si" : "no", plazo: form.querySelector("#plazo")?.value || "" });
             const nombre = (form.querySelector("#nombre")?.value || "").trim().split(/\s+/)[0];
             const gracias = document.createElement("div");
             gracias.className = "form-thanks";
@@ -651,7 +651,8 @@ document.documentElement.classList.add("js");
    Medición (Google Analytics 4). Inactiva mientras GA4_ID esté vacío.
    Para activarla: poner el ID de medición (G-XXXXXXXXXX) y actualizar la
    política de privacidad (sección de cookies y analítica).
-   Eventos: clic_whatsapp, clic_telefono, clic_correo, formulario_enviado.
+   Eventos: whatsapp_click (con linea y modelo, de los atributos data-mh-*),
+   clic_telefono, clic_correo y generate_lead (solo si el servidor aceptó el formulario).
    -------------------------------------------------------------------------- */
 const GA4_ID = "";
 (function () {
@@ -669,8 +670,11 @@ const GA4_ID = "";
         const a = e.target.closest("a[href]");
         if (!a) return;
         const href = a.getAttribute("href");
-        const evento = /wa\.me|whatsapp/.test(href) ? "clic_whatsapp" : href.startsWith("tel:") ? "clic_telefono" : href.startsWith("mailto:") ? "clic_correo" : null;
-        if (evento) window.gtag("event", evento, { ubicacion: location.pathname, texto: a.textContent.trim().slice(0, 60) });
+        const evento = /wa\.me|whatsapp/.test(href) ? "whatsapp_click" : href.startsWith("tel:") ? "clic_telefono" : href.startsWith("mailto:") ? "clic_correo" : null;
+        if (!evento) return;
+        const datos = { ubicacion: location.pathname, linea: a.dataset.mhLinea || "general" };
+        if (a.dataset.mhModelo) datos.modelo = a.dataset.mhModelo;
+        window.gtag("event", evento, datos);
     });
 })();
 function medirEvento(nombre, datos) {

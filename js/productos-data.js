@@ -1267,7 +1267,12 @@ const PAGINAS_LINEA = {
     refrigeracion: "/lineas/refrigeradores-para-farmacia-y-laboratorio.html",
     calentadores: "/lineas/calentadores-de-sangre-e-infusion.html",
     esterilizadores: "/lineas/autoclaves-de-sobremesa.html",
-    "tecnologia-informacion": "/lineas/software-pacs-y-ris.html"
+    "tecnologia-informacion": "/lineas/software-pacs-y-ris.html",
+    anestesia: "/lineas/maquinas-de-anestesia-peru.html",
+    laboratorio: "/lineas/equipos-de-laboratorio-clinico.html",
+    psicomotricidad: "/lineas/modulos-de-psicomotricidad-infantil.html",
+    "evaluacion-psicologica": "/lineas/test-psicologicos-peru.html",
+    "desarrollo-infantil": "/lineas/evaluacion-desarrollo-infantil.html"
 };
 function urlLinea(clave) {
     return PAGINAS_LINEA[clave] || `/productos.html#${clave}`;

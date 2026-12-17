@@ -212,7 +212,7 @@ ${encabezado}
                         ${p.modeloDetalle ? `<p class="equipo-modelo">${esc(p.modeloDetalle)}</p>` : ""}
                         <p class="equipo-resumen">${esc(p.resumen)}</p>
                         <div class="equipo-actions">
-                            <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener">${iconoWhatsApp()} Cotizar por WhatsApp</a>
+                            <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(p.categoria, p)}>${iconoWhatsApp()} Cotizar por WhatsApp</a>
                             ${p.ficha ? `<a class="btn equipo-secondary" href="${esc(p.ficha)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaFicha || "Ficha técnica (PDF)")}</a>` : ""}
                             ${p.catalogo ? `<a class="btn equipo-secondary" href="${esc(p.catalogo)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaCatalogo || "Catálogo (PDF)")}</a>` : ""}
                         </div>
@@ -245,7 +245,7 @@ ${p.caracteristicas.filter((c) => !/^Confirmar/.test(c)).map((c) => `           
 ${relacionados.length ? `
         <section class="equipo-relacionados">
             <div class="container">
-                <div class="section-heading"><h2>Más equipos de ${esc(categoria.toLowerCase())}</h2><a class="text-link" href="${urlLinea(p.categoria)}">${PAGINAS_LINEA[p.categoria] ? "Cómo elegir y comparar →" : "Ver toda la línea →"}</a></div>
+                <div class="section-heading"><h2>Más equipos de ${esc(categoria.toLowerCase())}</h2><a class="text-link" href="${urlLinea(p.categoria)}${PAGINAS_LINEA[p.categoria] && LINEAS[p.categoria]?.comparar ? "#comparar-title" : ""}">${PAGINAS_LINEA[p.categoria] ? "Cómo elegir y comparar →" : "Ver toda la línea →"}</a></div>
                 <ul class="related-list">
 ${relacionados.map((o) => `                    <li><a href="${urlEquipo(o)}"><img src="${esc(o.imagen)}" alt="" loading="lazy" width="96" height="96"><span><b>${esc(nombreCompleto(o))}</b>${esc(o.nombre)}</span></a></li>`).join("\n")}
                 </ul>
@@ -259,7 +259,7 @@ ${relacionados.map((o) => `                    <li><a href="${urlEquipo(o)}"><im
                     <p>Cuéntanos la cantidad y tu ciudad. Te respondemos en menos de 24 horas hábiles con disponibilidad y condiciones.</p>
                 </div>
                 <div class="equipo-cierre-acciones">
-                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener">${iconoWhatsApp()} Cotizar por WhatsApp</a>
+                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(p.categoria, p)}>${iconoWhatsApp()} Cotizar por WhatsApp</a>
                     <a class="btn equipo-secondary" href="/productos.html">Ver todo el catálogo</a>
                 </div>
             </div>
@@ -270,6 +270,11 @@ ${pie}
 
 </html>
 `;
+}
+
+/* Atributos para medir los clics de WhatsApp por línea y modelo (ver js/main.js). */
+function medir(linea, p) {
+    return `data-mh-accion="whatsapp" data-mh-linea="${linea}"${p ? ` data-mh-modelo="${urlEquipo(p).replace(/^\/equipos\/|\.html$/g, "")}"` : ""}`;
 }
 
 /* --- Página de una línea (categoría) ------------------------------------ */
@@ -290,7 +295,7 @@ function paginaLinea(clave) {
     const categoria = CATEGORIAS[clave];
     const modelos = PRODUCTOS.filter((p) => p.categoria === clave);
     const titulo = `${t.titulo} | Medical Healthcare`;
-    const mensaje = `Hola, quisiera asesoría y una cotización de ${t.h1.toLowerCase()}. ¿Podrían ayudarme a elegir el modelo adecuado?`;
+    const mensaje = `Hola, quisiera asesoría y una cotización de ${t.h1.charAt(0).toLowerCase() + t.h1.slice(1)}. ¿Podrían ayudarme a elegir el modelo adecuado?`;
     const whatsapp = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
     const marca = MOSTRAR_MARCA_GEN;
 
@@ -394,20 +399,31 @@ ${encabezado}
                 <h1>${esc(t.h1)} <span>en Perú</span></h1>
 ${t.intro.map((p) => `                <p>${esc(p)}</p>`).join("\n")}
                 <div class="linea-acciones">
-                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener">${iconoWhatsApp()} Pedir asesoría por WhatsApp</a>
-                    <a class="btn equipo-secondary" href="#modelos-title">Ver los ${modelos.length} modelos</a>
+                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(clave)}>${iconoWhatsApp()} Pedir asesoría por WhatsApp</a>
+                    <a class="btn equipo-secondary" href="#modelos-title">${modelos.length === 1 ? "Ver el modelo" : `Ver los ${modelos.length} modelos`}</a>
                 </div>
             </div>
         </section>
 
         <section class="linea-seccion" aria-labelledby="modelos-title">
             <div class="container">
-                <h2 id="modelos-title">Modelos disponibles</h2>
+                <h2 id="modelos-title">${modelos.length === 1 ? "Modelo disponible" : "Modelos disponibles"}</h2>
                 <div class="products linea-grid">${tarjetas}
                 </div>
             </div>
         </section>
-${tabla}
+${tabla}${t.cotizar ? `
+        <section class="linea-seccion linea-cotizar" aria-labelledby="cotizar-title">
+            <div class="container">
+                <h2 id="cotizar-title">${esc(t.cotizar.titulo)}</h2>
+                <p>${esc(t.cotizar.texto)}</p>
+${t.cotizar.lista ? `                <ul class="linea-lista">
+${t.cotizar.lista.map((x) => `                    <li>${esc(x)}</li>`).join("\n")}
+                </ul>
+` : ""}                <p><a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(clave)}>${iconoWhatsApp()} ${esc(t.cotizar.boton || "Solicitar cotización por WhatsApp")}</a></p>
+            </div>
+        </section>
+` : ""}
         <section class="linea-seccion linea-elegir" aria-labelledby="elegir-title">
             <div class="container">
                 <h2 id="elegir-title">Cómo elegir</h2>
@@ -436,7 +452,7 @@ ${t.faq.map(([q, a]) => `                    <details><summary>${esc(q)}</summar
                     <p>Cuéntanos qué necesitas, la cantidad y tu ciudad. Te respondemos en menos de 24 horas hábiles con una recomendación y condiciones.</p>
                 </div>
                 <div class="equipo-cierre-acciones">
-                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener">${iconoWhatsApp()} Pedir asesoría por WhatsApp</a>
+                    <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(clave)}>${iconoWhatsApp()} Pedir asesoría por WhatsApp</a>
                     <a class="btn equipo-secondary" href="/productos.html">Ver todo el catálogo</a>
                 </div>
             </div>

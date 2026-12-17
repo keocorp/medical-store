@@ -29,6 +29,7 @@ module.exports = {
             ["¿Cuál sirve para ambulancia?", "El iV100. Cumple las normas EN 1789 y EN 13718-1 para ambulancia terrestre y aérea, resiste caídas de hasta 1.2 m y su batería dura hasta 11 horas."],
             ["¿Se conectan a una central de monitoreo?", "La Serie iV y el iV100 se conectan a una central de monitoreo y a la historia clínica electrónica. Revisamos contigo la compatibilidad antes de cotizar."],
         ],
+        cotizar: { titulo: "¿Necesitas cotizar varios monitores?", texto: "Indícanos la cantidad, el área de destino y la ciudad de entrega. Pide que la propuesta separe:", lista: ["La configuración de cada monitor", "Los accesorios incluidos", "Los opcionales", "El plazo estimado de entrega"] },
         compromisos: false,
     },
 
@@ -52,6 +53,7 @@ module.exports = {
             ["¿Cuál conviene para una farmacia pequeña?", "El FS15V (150 litros) ocupa poco espacio. Si necesitas un estante más, el FS20V ofrece 200 litros con la misma base de 60 × 60 cm."],
             ["¿Tienen modelos de gran capacidad?", "Sí. El PN45V tiene 450 litros y el AF140V, con dos puertas de vidrio, 1,400 litros para farmacias hospitalarias y almacenes."],
         ],
+        cotizar: { titulo: "Para cotizar tu refrigeradora para farmacia", texto: "Envíanos estos datos y te recomendamos el modelo:", lista: ["Volumen que necesitas almacenar, en litros", "Espacio útil: ancho, fondo y alto del lugar", "Acceso de entrega: ancho de puertas, pasillos o escaleras", "Destino (farmacia, laboratorio o almacén) y ciudad"] },
         compromisos: true,
     },
 
@@ -122,5 +124,259 @@ module.exports = {
             ["¿Cómo se implementan?", "La implementación y la capacitación se coordinan contigo. El alcance y las condiciones se definen en la cotización según tu institución."],
         ],
         compromisos: false,
+    },
+
+    anestesia: {
+        "titulo": "Máquinas de anestesia en Perú | COMEN AX-500",
+        "h1": "Máquinas de anestesia",
+        "descripcion": "Máquina de anestesia COMEN AX-500 con pantalla táctil de 10,4 pulgadas y modos VCV y PCV. Consulta la configuración y cotiza en Perú.",
+        "intro": [
+            "La COMEN AX-500 es una máquina para anestesia perioperatoria, con pantalla táctil TFT de 10,4 pulgadas y diseño modular.",
+            "Trae los modos Manual/Spont, VCV y PCV, y admite modos ventilatorios y monitorización opcionales según la configuración que se cotice."
+        ],
+        "comparar": null,
+        "criterios": [
+            [
+                "Modos ventilatorios",
+                "Estándar: Manual/Spont, VCV y PCV. Opcionales: PRVC, SIMV-VC, SIMV-PC, SIMV-PRVC, CPAP/PSV y PSVPro; CPB opcional."
+            ],
+            [
+                "Monitorización",
+                "BIS, gases anestésicos y CO₂ se agregan como módulos opcionales, según la configuración."
+            ],
+            [
+                "Espacio en sala",
+                "Mide 678 × 580 × 1370 mm y pesa 90 kg en la configuración estándar."
+            ],
+            [
+                "Alimentación",
+                "100–240 V CA, 50/60 Hz."
+            ]
+        ],
+        "faq": [
+            [
+                "¿La interfaz está en español?",
+                "Sí. La interfaz está disponible en español y otros idiomas."
+            ],
+            [
+                "¿Tiene evacuación de gases anestésicos?",
+                "El sistema de evacuación de gases anestésicos (AGSS) es opcional."
+            ],
+            [
+                "¿Qué capacidad tiene el absorbedor de CO₂?",
+                "2000 ml, con bypass estándar."
+            ]
+        ],
+        "cotizar": {
+            "titulo": "¿Qué debe detallar la propuesta?",
+            "texto": "Indica la cantidad y la ciudad de entrega. Pide que la propuesta separe los accesorios incluidos de los opcionales y que indique los módulos y vaporizadores de la configuración, los requisitos de instalación, el plazo de entrega y el alcance del soporte en tu ciudad."
+        },
+        "compromisos": false
+    },
+
+    laboratorio: {
+        "titulo": "Identificación microbiana y antibiograma en Perú | DL Biotech",
+        "h1": "Identificación microbiana y antibiograma",
+        "descripcion": "Sistema DL Biotech D2 Mini para identificación microbiana y antibiograma (ID/AST) con resultados MIC y S/I/R. Cotiza equipo y consumibles en Perú.",
+        "intro": [
+            "El DL Biotech D2 Mini es un sistema de sobremesa para identificación microbiana y pruebas de susceptibilidad a antimicrobianos (ID/AST) en el laboratorio de microbiología.",
+            "Lee al menos 50 tarjetas por hora y entrega resultados de identificación, concentración mínima inhibitoria (MIC) e interpretación S/I/R."
+        ],
+        "comparar": null,
+        "criterios": [
+            [
+                "Volumen de trabajo",
+                "Lee al menos 50 tarjetas por hora. El muestreador automático es opcional."
+            ],
+            [
+                "Espacio en la mesa",
+                "Ocupa 215 × 258 mm; mide 215 mm de alto con la pantalla cerrada y 378 mm con la pantalla abierta. Pesa 4,4 kg."
+            ],
+            [
+                "Integración",
+                "El folleto describe soporte LIS y WHONET, formato de informe personalizable y funciones estadísticas."
+            ],
+            [
+                "Ambiente de trabajo",
+                "Funciona entre 5 y 30 °C, con humedad relativa de hasta 80 %, a 100–240 V CA, 50/60 Hz."
+            ]
+        ],
+        "faq": [
+            [
+                "¿Cuántos microorganismos identifica?",
+                "Más de 500, según la ficha técnica."
+            ],
+            [
+                "¿Detecta mecanismos de resistencia?",
+                "Hace seguimiento de mecanismos de resistencia como MRSA, VRE y ESBL."
+            ],
+            [
+                "¿Qué métodos usa?",
+                "Colorimetría para la identificación y turbidimetría para la susceptibilidad a antimicrobianos."
+            ]
+        ],
+        "cotizar": {
+            "titulo": "¿Cómo comparar el costo de compra?",
+            "texto": "Pide precios separados del equipo y de los consumibles, las presentaciones disponibles, los plazos de reposición y las condiciones de servicio. Comparar estos conceptos ayuda a estimar el presupuesto anual."
+        },
+        "compromisos": false
+    },
+
+    psicomotricidad: {
+        "titulo": "Módulos de psicomotricidad infantil en Perú | Medstep",
+        "h1": "Módulos de psicomotricidad infantil",
+        "descripcion": "Módulos de espuma Medstep PSI-003, PSI-001 y PSI-002 para bebés y niños. Compara piezas, medidas y edades, y cotiza en Lima y todo el Perú.",
+        "intro": [
+            "Módulos de espuma de alta densidad con forro de lino plastificado y lavable, para estimulación temprana y terapia psicomotriz. Las piezas se unen con velcro y se arman según la indicación del especialista.",
+            "Hay tres sets según la edad: PSI-003 para bebés menores de 12 meses (8 piezas), PSI-001 de 1 a 3 años (7 piezas) y PSI-002 de 3 años a más (18 piezas)."
+        ],
+        "comparar": [
+            "Edad",
+            "Colchoneta"
+        ],
+        "criterios": [
+            [
+                "Edad de los niños",
+                "Menores de 12 meses: PSI-003, con piezas de poca altura para el gateo y el rolado. De 1 a 3 años: PSI-001, para trepar, gatear y mantener el equilibrio. De 3 años a más: PSI-002, para armar circuitos."
+            ],
+            [
+                "Espacio disponible",
+                "Mide el ancho y el largo del ambiente. En el PSI-002 las piezas más largas (poste, semicírculo y cilindro) miden 120 cm; las colchonetas del PSI-003 y del PSI-001 miden 120 × 65 cm y 100 × 50 cm."
+            ],
+            [
+                "Colores",
+                "Azul, verde, amarillo, rojo y naranja. Puedes combinar el color de cada pieza (opcional)."
+            ],
+            [
+                "Limpieza",
+                "El forro es plastificado y lavable, con cierre de cremallera. Se limpia sin fibra metálica y sin dejar líquidos ni aceites sobre la superficie."
+            ]
+        ],
+        "faq": [
+            [
+                "¿Qué set conviene para estimulación temprana?",
+                "Para bebés menores de 12 meses, el PSI-003. De 1 a 3 años, el PSI-001."
+            ],
+            [
+                "¿De qué material son?",
+                "Espuma de alta densidad ZebraParaíso 400 con forro de lino pesado, plastificado y lavable."
+            ],
+            [
+                "¿Las medidas son exactas?",
+                "Son aproximadas, con una tolerancia de ±5 %. Otras características se pueden pedir al cotizar."
+            ]
+        ],
+        "cotizar": {
+            "titulo": "¿Qué conviene medir antes de cotizar?",
+            "texto": "Anota el ancho y el largo del ambiente y el espacio de acceso. Al pedir la cotización, indica:",
+            "lista": [
+                "El set o los sets que necesitas y la cantidad",
+                "Los colores por pieza, si quieres combinarlos",
+                "La ciudad de entrega"
+            ]
+        },
+        "compromisos": false
+    },
+
+    "evaluacion-psicologica": {
+        "titulo": "Test psicológicos WPPSI-IV, WISC-V y WAIS-IV en Perú",
+        "h1": "Test de inteligencia Wechsler",
+        "descripcion": "Escalas Wechsler WPPSI-IV (2½ a 7½ años), WISC-V (6 a 16 años) y WAIS-IV (16 a 90 años). Consulta la edición y el contenido del juego, y cotiza en Perú.",
+        "intro": [
+            "Escalas de Wechsler para evaluar la capacidad cognitiva de niños, adolescentes y adultos, de uso profesional.",
+            "Hay tres escalas según la edad: WPPSI-IV de 2 años y 6 meses a 7 años y 7 meses, WISC-V de 6 años a 16 años y 11 meses y WAIS-IV de 16 a 90 años."
+        ],
+        "comparar": [
+            "Edad de aplicación",
+            "Tiempo de aplicación"
+        ],
+        "criterios": [
+            [
+                "Edad de la persona evaluada",
+                "Entre los 6 años y los 7 años y 7 meses se superponen el WPPSI-IV y el WISC-V; a los 16 años, el WISC-V y el WAIS-IV. Elige según el protocolo de tu servicio."
+            ],
+            [
+                "Corrección",
+                "El WISC-V se corrige a mano o en línea en Q-global; el juego incluye 25 usos de corrección en línea."
+            ],
+            [
+                "Edición e idioma",
+                "Confirma al cotizar la edición y el idioma que necesitas. El WAIS-IV corresponde a la adaptación española de septiembre de 2012."
+            ],
+            [
+                "Requisitos de compra",
+                "El WISC-V y el WAIS-IV tienen clasificación C. Consulta los requisitos de compra al cotizar."
+            ]
+        ],
+        "faq": [
+            [
+                "¿Qué escala corresponde a cada edad?",
+                "WPPSI-IV de 2 años y 6 meses a 7 años y 7 meses; WISC-V de 6 años a 16 años y 11 meses; WAIS-IV de 16 a 90 años."
+            ],
+            [
+                "¿Cuánto dura la aplicación?",
+                "El WISC-V, unos 65 minutos con las 10 pruebas principales o 48 minutos con las 7 del CI total. El WAIS-IV, entre 60 y 90 minutos."
+            ],
+            [
+                "¿Qué incluye el juego del WAIS-IV?",
+                "Manuales de aplicación, corrección e interpretación, cuadernos de estímulos 1 y 2, cuadernillos de anotación y de respuestas, plantilla de corrección y cubos, en maletín."
+            ]
+        ],
+        "cotizar": {
+            "titulo": "¿Qué debes confirmar al solicitar una propuesta?",
+            "texto": "Indica la prueba, la edición y el idioma que necesitas. Consulta los componentes del juego, las condiciones de licencia, los requisitos de compra profesional y la disponibilidad de reposiciones."
+        },
+        "compromisos": false
+    },
+
+    "desarrollo-infantil": {
+        "titulo": "Baterías de desarrollo infantil en Perú: TEPSI, TAP y EEDP",
+        "h1": "Baterías TEPSI, TAP y EEDP",
+        "descripcion": "Baterías Medstep para aplicar el TEPSI, el Test Abreviado Peruano (TAP) y la EEDP. Compara edades y contenido del kit y cotiza para tu institución en Perú.",
+        "intro": [
+            "Materiales para que profesionales capacitados apliquen tres pruebas de desarrollo infantil, cada uno en su estuche de transporte.",
+            "La EEDP evalúa de 0 a 24 meses y el TAP de 1 a 30 meses; ambos cubren las áreas motora, de coordinación, lenguaje y social. El TEPSI evalúa coordinación, lenguaje y motricidad."
+        ],
+        "comparar": [
+            "Edad",
+            "Hojas de registro|Protocolos EEDP"
+        ],
+        "criterios": [
+            [
+                "Prueba que aplica tu servicio",
+                "Elige la batería según el protocolo que usa tu equipo: TEPSI, Test Abreviado Peruano (TAP) o Escala de Evaluación del Desarrollo Psicomotor (EEDP)."
+            ],
+            [
+                "Edad del niño",
+                "EEDP de 0 a 24 meses; TAP de 1 a 30 meses. Para el TEPSI, revisa el rango de edad en el protocolo del test."
+            ],
+            [
+                "Material de registro",
+                "El TEPSI incluye 100 hojas de registro, el TAP 50 y la EEDP 10 protocolos. Consulta por reposiciones al cotizar."
+            ],
+            [
+                "Disponibilidad",
+                "Algunos materiales, como juguetes, colores y dimensiones, están sujetos a disponibilidad de stock."
+            ]
+        ],
+        "faq": [
+            [
+                "¿Quién puede aplicar estas pruebas?",
+                "Profesionales capacitados, siguiendo el protocolo de cada test."
+            ],
+            [
+                "¿Cuál evalúa a bebés desde el nacimiento?",
+                "La EEDP, de 0 a 24 meses."
+            ],
+            [
+                "¿Qué incluye cada batería?",
+                "Los materiales manipulativos y de registro que pide cada prueba, en un estuche de transporte. El detalle está en cada ficha."
+            ]
+        ],
+        "cotizar": {
+            "titulo": "¿Cómo pedir una cotización comparable?",
+            "texto": "Indica la batería, la cantidad y la ciudad de entrega. Pide el detalle de las piezas y materiales incluidos y consulta por la disponibilidad de reposiciones."
+        },
+        "compromisos": false
     },
 };

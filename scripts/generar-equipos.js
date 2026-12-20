@@ -113,7 +113,14 @@ const COMPROMISOS_MONITORES = [
     [COMPROMISOS[2][0], "Garantía y accesorios según cotización"],
     COMPROMISOS[3],
 ];
+/* Instrumental quirúrgico: sin instalación; la garantía es la que declara el fabricante. */
+const COMPROMISOS_INSTRUMENTAL = [
+    [icono('<path d="M4 7h16M4 12h10M4 17h7"/>'), "Composición y medidas a pedido"],
+    [COMPROMISOS[2][0], "3 años de garantía del fabricante"],
+    COMPROMISOS[3],
+];
 const COMPROMISOS_POR_CATEGORIA = {
+    "instrumental-quirurgico": [COMPROMISOS_INSTRUMENTAL, "Condiciones del set"],
     monitorizacion: [COMPROMISOS_MONITORES, "Condiciones del monitor"],
     "tecnologia-informacion": [COMPROMISOS_SOFTWARE, "Condiciones del software"],
     psicomotricidad: [COMPROMISOS_PSICOMOTRICIDAD, "Condiciones del módulo"],
@@ -346,10 +353,10 @@ function paginaLinea(clave) {
     const tabla = t.comparar ? `
         <section class="linea-seccion" aria-labelledby="comparar-title">
             <div class="container">
-                <h2 id="comparar-title">Comparación de modelos</h2>
+                <h2 id="comparar-title">Comparación de ${t.unidades || "modelos"}</h2>
                 <div class="linea-tabla-scroll" tabindex="0" role="region" aria-labelledby="comparar-title">
                     <table class="linea-tabla">
-                        <thead><tr><th scope="col">Modelo</th>${t.comparar.map((c) => `<th scope="col">${esc(c.split("|")[0])}</th>`).join("")}</tr></thead>
+                        <thead><tr><th scope="col">${t.unidades ? "Set" : "Modelo"}</th>${t.comparar.map((c) => `<th scope="col">${esc(c.split("|")[0])}</th>`).join("")}</tr></thead>
                         <tbody>
 ${modelos.map((p) => `                            <tr><th scope="row"><a href="${urlEquipo(p)}">${esc(nombreCompleto(p))}</a></th>${t.comparar.map((c) => `<td>${escValor(valorSpec(p, c))}</td>`).join("")}</tr>`).join("\n")}
                         </tbody>
@@ -400,14 +407,14 @@ ${encabezado}
 ${t.intro.map((p) => `                <p>${esc(p)}</p>`).join("\n")}
                 <div class="linea-acciones">
                     <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(clave)}>${iconoWhatsApp()} Pedir asesoría por WhatsApp</a>
-                    <a class="btn equipo-secondary" href="#modelos-title">${modelos.length === 1 ? "Ver el modelo" : `Ver los ${modelos.length} modelos`}</a>
+                    <a class="btn equipo-secondary" href="#modelos-title">${modelos.length === 1 ? "Ver el modelo" : `Ver los ${modelos.length} ${t.unidades || "modelos"}`}</a>
                 </div>
             </div>
         </section>
 
         <section class="linea-seccion" aria-labelledby="modelos-title">
             <div class="container">
-                <h2 id="modelos-title">${modelos.length === 1 ? "Modelo disponible" : "Modelos disponibles"}</h2>
+                <h2 id="modelos-title">${modelos.length === 1 ? "Modelo disponible" : `${t.unidades ? t.unidades.charAt(0).toUpperCase() + t.unidades.slice(1) : "Modelos"} disponibles`}</h2>
                 <div class="products linea-grid">${tarjetas}
                 </div>
             </div>

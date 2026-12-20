@@ -55,6 +55,7 @@ function iconoCategoria(clave) {
         refrigeracion: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 9h14M8 5v1M8 12v4"/>',
         calentadores: '<path d="M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0c0-5-5-9-7-13Z M9 15a3 3 0 0 0 3 3"/>',
         esterilizadores: '<rect x="2" y="5" width="20" height="14" rx="3"/><circle cx="10" cy="12" r="4"/><path d="M18 9v1M18 14v1M5 19v2M19 19v2"/>',
+        'instrumental-quirurgico': '<circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 15.7 16 3M16 15.7 8 3"/>',
         'tecnologia-informacion': '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 10h3l2-3 3 6 2-3h2"/>',
         psicomotricidad: '<rect x="3" y="14" width="7" height="7" rx="1"/><path d="M10 21h11v-4c0-2-2-3-4-3h-7"/><circle cx="16" cy="6" r="3"/>',
         'evaluacion-psicologica': '<path d="M9 4H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m9 13 2 2 4-4"/>',
@@ -68,7 +69,7 @@ function iconoCategoria(clave) {
 document.querySelectorAll(".line-grid > a").forEach((a) => {
     const ruta = new URL(a.href).pathname;
     const clave = a.hash.slice(1) || Object.keys(PAGINAS_LINEA).find((k) => PAGINAS_LINEA[k] === ruta);
-    if (CATEGORIAS[clave]) a.insertAdjacentHTML("afterbegin", `<i class="line-icon">${iconoCategoria(clave)}</i>`);
+    if (CATEGORIAS[clave] || ruta === "/productos.html") a.insertAdjacentHTML("afterbegin", `<i class="line-icon">${iconoCategoria(clave)}</i>`);
 });
 document.querySelectorAll(".dropdown-content").forEach((menu) => {
     menu.innerHTML = `<a href="/productos.html">${iconoCategoria("all")}<span>Todos los productos</span></a>` + Object.entries(CATEGORIAS)

@@ -33,6 +33,33 @@ module.exports = {
         compromisos: false,
     },
 
+    "instrumental-quirurgico": {
+        titulo: "Instrumental quirúrgico en Perú: sets por procedimiento | Medstep",
+        h1: "Instrumental quirúrgico",
+        descripcion: "Instrumental quirúrgico Medstep en acero inoxidable: sets de curaciones, suturas, cirugía menor, DIU, legrado y oftalmología. Compara y cotiza en todo el Perú.",
+        intro: [
+            "Sets de instrumental quirúrgico Medstep en acero inoxidable, armados por procedimiento para tópicos, consultorios, urgencias y centros quirúrgicos.",
+            "Hay siete: curaciones, retiro de puntos, suturas, pequeñas intervenciones, inserción y retiro de DIU, legrado uterino y extracción de cuerpo extraño ocular. Los modelos, las medidas y la composición se adaptan a lo que necesite tu servicio.",
+        ],
+        unidades: "sets",
+        comparar: ["Especialidad", "Dónde se usa", "Componentes"],
+        criterios: [
+            ["Procedimiento", "Para heridas y apósitos, el set de curaciones. Para cerrar heridas, el de suturas, y para el control posterior, el de retiro de puntos. Si haces procedimientos quirúrgicos menores, el de pequeñas intervenciones reúne corte, hemostasia, separación y sutura."],
+            ["Especialidad", "En ginecología y obstetricia hay dos sets: inserción y retiro de DIU, y legrado uterino. En oftalmología, el de extracción de cuerpo extraño."],
+            ["Composición y medidas", "Cada set parte de una lista base. Puedes pedir otros modelos, medidas o cantidades por pieza según el protocolo de tu establecimiento."],
+            ["Rotación y esterilización", "Calcula cuántos sets usas por turno y cuánto demora tu ciclo de limpieza y esterilización, para no quedarte sin instrumental listo."],
+        ],
+        faq: [
+            ["¿De qué material es el instrumental?", "De acero inoxidable. Según el fabricante, la mayoría de las piezas es de acero de grado 420 y algunas son de la serie 300, según su uso."],
+            ["¿Qué certificación tiene el fabricante?", "SITEC (Pvt.) Ltd., que fabrica el instrumental Medstep, tiene su sistema de gestión de calidad certificado con la norma EN ISO 13485:2016 por TÜV AUSTRIA. El certificado indica vigencia hasta el 23 de septiembre de 2027."],
+            ["¿Qué garantía tiene?", "El fabricante declara 3 años de garantía para su instrumental quirúrgico. Las condiciones se confirman en la cotización."],
+            ["¿Se puede cambiar el contenido de un set?", "Sí. Los modelos, las medidas y la composición se adaptan a las necesidades de cada cliente. Envíanos tu lista y la revisamos."],
+            ["¿Se puede esterilizar en autoclave?", "La limpieza, la desinfección y la esterilización en autoclave deben seguir las instrucciones de uso del fabricante para cada instrumento. También tenemos autoclaves de sobremesa."],
+        ],
+        cotizar: { titulo: "Para cotizar tu instrumental quirúrgico", texto: "Envíanos estos datos por WhatsApp:", lista: ["Set o procedimiento que necesitas", "Cantidad de sets", "Piezas, modelos o medidas que quieras cambiar o agregar", "Tipo de establecimiento y ciudad de entrega"] },
+        compromisos: false,
+    },
+
     refrigeracion: {
         titulo: "Refrigeradores para farmacia, laboratorio y medicamentos en Perú | Frimed",
         h1: "Refrigeradores para farmacia y laboratorio",

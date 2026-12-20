@@ -22,6 +22,7 @@ const CATEGORIAS = {
     refrigeracion: "Refrigeración",
     calentadores: "Calentadores de sangre",
     esterilizadores: "Esterilizadores de sobremesa",
+    "instrumental-quirurgico": "Instrumental quirúrgico",
     "tecnologia-informacion": "Tecnología de la información",
     psicomotricidad: "Psicomotricidad infantil",
     "evaluacion-psicologica": "Evaluación psicológica",
@@ -1196,6 +1197,364 @@ const PRODUCTOS = [
             "Amplía sus parámetros con módulos adicionales",
             "Confirmar los parámetros y accesorios incluidos al cotizar"
         ]
+    },
+    /* ------------- MEDSTEP: INSTRUMENTAL QUIRÚRGICO (20/12) ------------- */
+    {
+        "id": "setcuraciones",
+        "nuevo": true,
+        "nombre": "Instrumental para curación de heridas",
+        "marca": "Medstep",
+        "modelo": "Set de curaciones",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-curaciones.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-curaciones.pdf",
+        "etiquetaFicha": "Catálogo Set de curaciones (PDF)",
+        "resumen": "Set de instrumental para curaciones: atención de heridas, manipulación de apósitos y preparación de material clínico. Reúne piezas de prensión, hemostasia, exploración y corte.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Curaciones y procedimientos"
+            ],
+            [
+                "Dónde se usa",
+                "Tópicos, consultorios y atención ambulatoria u hospitalaria"
+            ],
+            [
+                "Componentes",
+                "5 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Pinza de disección estándar sin dientes<br>Pinza portaesponja Gross curva con cremallera<br>Pinza hemostática Kelly recta<br>Sonda acanalada<br>Tijera recta de punta roma-aguda"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para manejo de heridas, apósitos y material de curación",
+            "Instrumentos de prensión, hemostasia, exploración y corte",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setpuntos",
+        "nuevo": true,
+        "nombre": "Instrumental para retirar suturas",
+        "marca": "Medstep",
+        "modelo": "Set de retiro de puntos",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-retiro-de-puntos.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-retiro-de-puntos.pdf",
+        "etiquetaFicha": "Catálogo Set de retiro de puntos (PDF)",
+        "resumen": "Set de instrumental para retirar puntos y manejar material en procedimientos de curación. Incluye la tijera Littauer, con instrumentos de corte, disección y hemostasia.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Curaciones y procedimientos"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios, tópicos, servicios de enfermería y salas de curaciones"
+            ],
+            [
+                "Componentes",
+                "7 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Mango de bisturí<br>Pinza de disección con dientes<br>Pinza de disección sin dientes<br>Pinza Kelly curva<br>Tijera Littauer para retiro de puntos<br>Riñonera de acero inoxidable<br>Hoja de bisturí"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para el retiro de suturas cutáneas en atención ambulatoria",
+            "Instrumentos de corte, disección y hemostasia",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setsuturas",
+        "nuevo": true,
+        "nombre": "Instrumental para suturar heridas",
+        "marca": "Medstep",
+        "modelo": "Set de suturas",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-suturas.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-suturas.pdf",
+        "etiquetaFicha": "Catálogo Set de suturas (PDF)",
+        "resumen": "Set de instrumental para el cierre de heridas y la sutura de tejidos por personal capacitado. Reúne instrumentos de corte, disección, hemostasia y sujeción de agujas.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Curaciones y procedimientos"
+            ],
+            [
+                "Dónde se usa",
+                "Urgencias, tópicos, consultorios y cirugía ambulatoria"
+            ],
+            [
+                "Componentes",
+                "11 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Mangos de bisturí<br>Pinza Allis para tejidos<br>Pinza de campo Backhaus<br>Pinza de disección con dientes<br>Pinza de disección estándar<br>Pinza Halsted-Mosquito curva<br>Pinza Halsted-Mosquito recta<br>Portaagujas Mayo-Hegar recto<br>Tijera Mayo curva<br>Tijera Mayo recta<br>Riñonera de acero inoxidable"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para procedimientos de reparación y sutura de tejidos",
+            "Uso por personal capacitado",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setmenor",
+        "nuevo": true,
+        "nombre": "Instrumental para cirugía menor",
+        "marca": "Medstep",
+        "modelo": "Set de pequeñas intervenciones",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-pequenas-intervenciones.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-pequenas-intervenciones.pdf",
+        "etiquetaFicha": "Catálogo Set de pequeñas intervenciones (PDF)",
+        "resumen": "Set de instrumental de pequeñas intervenciones quirúrgicas. Integra piezas de corte, prensión, disección, hemostasia, separación y sutura, y se configura según la especialidad.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Urgencia, emergencia y cirugía"
+            ],
+            [
+                "Dónde se usa",
+                "Urgencias, tópicos y unidades de cirugía ambulatoria"
+            ],
+            [
+                "Componentes",
+                "11 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Mangos de bisturí<br>Pinzas Allis para tejidos<br>Pinzas de campo Backhaus<br>Pinzas de disección con y sin dientes<br>Pinzas Halsted-Mosquito rectas y curvas<br>Pinzas hemostáticas Kelly rectas y curvas<br>Pinzas Rochester-Pean rectas<br>Portaagujas Mayo-Hegar<br>Separadores Farabeuf<br>Sonda acanalada Nelaton<br>Tijeras Mayo rectas y curvas"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para procedimientos quirúrgicos menores",
+            "Corte, prensión, disección, hemostasia, separación y sutura en un solo set",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setdiu",
+        "nuevo": true,
+        "nombre": "Instrumental ginecológico para planificación familiar",
+        "marca": "Medstep",
+        "modelo": "Set de inserción y retiro de DIU",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-insercion-retiro-diu.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-insercion-retiro-diu.pdf",
+        "etiquetaFicha": "Catálogo Set de inserción y retiro de DIU (PDF)",
+        "resumen": "Set de instrumental para que el profesional de salud inserte y retire dispositivos intrauterinos. Reúne piezas de exposición, exploración y prensión ginecológica, dilatadores y corte.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios de ginecología, planificación familiar y atención ambulatoria especializada"
+            ],
+            [
+                "Componentes",
+                "8 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Espéculo vaginal Graves<br>Espéculo vaginal Cusco con ajuste central<br>Histerómetro Sims maleable y graduado<br>Pinza cervical Pozzi<br>Pinza portaesponja Foerster curva<br>Pinza portaesponja Foerster recta<br>Dilatadores Hegar<br>Tijera Mayo curva"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la inserción y el retiro de dispositivos intrauterinos",
+            "Instrumentos de exposición, exploración y prensión ginecológica",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setlegrado",
+        "nuevo": true,
+        "nombre": "Instrumental ginecológico para procedimientos uterinos",
+        "marca": "Medstep",
+        "modelo": "Set de legrado uterino",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-legrado-uterino.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-legrado-uterino.pdf",
+        "etiquetaFicha": "Catálogo Set de legrado uterino (PDF)",
+        "resumen": "Set de instrumental para legrado uterino cuando esté clínicamente indicado. Incluye curetas de distintos perfiles, dilatadores, instrumentos de exposición y pinzas ginecológicas.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Servicios de ginecología y obstetricia, y centros quirúrgicos"
+            ],
+            [
+                "Componentes",
+                "12 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Cureta uterina Gourdet<br>Cureta uterina fenestrada Greene dentada<br>Curetas uterinas Sims cortantes y maleables<br>Curetas uterinas Sims romas rígidas<br>Dilatadores Hegar<br>Espéculo vaginal Graves<br>Histerómetro Sims maleable<br>Pinza Bozemann curva<br>Pinza Winter<br>Pinza portaesponja Foerster recta<br>Pinza tirabala Schroeder<br>Valvas vaginales Doyen"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Curetas de distintos perfiles: cortantes, romas, maleables, rígidas y fenestradas",
+            "Uso según el protocolo asistencial de cada establecimiento",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setojo",
+        "nuevo": true,
+        "nombre": "Microinstrumental oftalmológico",
+        "marca": "Medstep",
+        "modelo": "Set de extracción de cuerpo extraño",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/medstep-set-extraccion-cuerpo-extrano.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/medstep-set-extraccion-cuerpo-extrano.pdf",
+        "etiquetaFicha": "Catálogo Set de extracción de cuerpo extraño (PDF)",
+        "resumen": "Set de instrumental para valorar y extraer cuerpos extraños oculares cuando el especialista lo indique. Incluye piezas delicadas de exposición, exploración y prensión.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Oftalmología"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios y servicios de oftalmología"
+            ],
+            [
+                "Componentes",
+                "8 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Blefarostato Barraquer para adulto y pediátrico<br>Separador Desmarres<br>Depresor escleral Schocket<br>Dilatador lacrimal doble Castroviejo<br>Instrumento tipo golf club spud<br>Pinza de joyero recta de punta fina<br>Pinza Douglas Cilia<br>Cánula lacrimal"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para procedimientos oftalmológicos de precisión",
+            "Blefarostatos en medida para adulto y pediátrica",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
     }
 ];
 
@@ -1237,6 +1596,13 @@ const DATOS_CLAVE = {
     edancx: "Pantallas de 10.1 a 15.6 pulgadas",
     edaniv: "Módulos según el paciente",
     iv100: "1.5 kg · batería de hasta 11 h",
+    setcuraciones: "5 tipos de instrumento",
+    setpuntos: "7 tipos de instrumento",
+    setsuturas: "11 tipos de instrumento",
+    setmenor: "11 tipos de instrumento",
+    setdiu: "8 tipos de instrumento",
+    setlegrado: "12 tipos de instrumento",
+    setojo: "8 tipos de instrumento",
 };
 PRODUCTOS.forEach((p) => { p.datoClave = p.datoClave || DATOS_CLAVE[p.id] || ""; });
 
@@ -1248,6 +1614,13 @@ const PALABRAS_CLAVE = {
     edancx: { titulo: "Monitor multiparámetro EDAN CX10, CX12 y CX15 en Perú", alias: ["monitor multiparámetro", "monitor de signos vitales", "monitor de cabecera", "monitor de hospitalización"] },
     edaniv: { titulo: "Monitor modular para UCI EDAN iV12, iV15 e iV17 en Perú", alias: ["monitor multiparámetro modular", "monitor para UCI", "monitor para sala de operaciones", "monitor de cuidados intensivos"] },
     iv100: { titulo: "Monitor de transporte EDAN iV100 para ambulancia en Perú", alias: ["monitor de traslado", "monitor portátil de signos vitales", "monitor para ambulancia", "monitor multiparámetro portátil"] },
+    setcuraciones: { titulo: "Set de curaciones en Perú: instrumental para heridas | Medstep", alias: ["set de instrumental para curaciones", "equipo de curaciones", "kit de curación de heridas"] },
+    setpuntos: { titulo: "Set para retirar puntos en Perú con tijera Littauer | Medstep", alias: ["set de instrumental para retirar puntos", "equipo de retiro de puntos", "kit para retirar suturas"] },
+    setsuturas: { titulo: "Set de suturas en Perú: instrumental quirúrgico | Medstep", alias: ["set de instrumental para suturas", "equipo de sutura", "kit de sutura"] },
+    setmenor: { titulo: "Set de cirugía menor en Perú: instrumental | Medstep", alias: ["set de instrumental de pequeñas intervenciones quirúrgicas", "equipo de cirugía menor", "set de cirugía menor"] },
+    setdiu: { titulo: "Set de inserción y retiro de DIU en Perú | Medstep", alias: ["set de instrumental para inserción y retiro de DIU", "equipo de inserción de DIU", "kit de DIU"] },
+    setlegrado: { titulo: "Set de legrado uterino en Perú: instrumental | Medstep", alias: ["set de instrumental de legrado uterino", "equipo de legrado uterino", "curetas uterinas"] },
+    setojo: { titulo: "Set de extracción de cuerpo extraño ocular en Perú | Medstep", alias: ["set de instrumental para extracción de cuerpo extraño", "set oftalmológico", "instrumental oftalmológico"] },
     wppsi4: { titulo: "Test WPPSI-IV en Perú: escala Wechsler de 2 a 7 años", alias: ["test de inteligencia para niños", "prueba de CI preescolar", "test Wechsler preescolar", "WPPSI 4"] },
     wisc5: { titulo: "Test WISC-V en Perú: escala Wechsler de 6 a 16 años", alias: ["test de inteligencia para niños y adolescentes", "prueba de coeficiente intelectual (CI)", "test Wechsler para niños", "WISC 5"] },
     wais4: { titulo: "Test WAIS-IV en Perú: escala Wechsler para adultos", alias: ["test de inteligencia para adultos", "prueba de coeficiente intelectual (CI)", "test Wechsler para adultos", "WAIS 4"] },
@@ -1277,7 +1650,8 @@ const PAGINAS_LINEA = {
     laboratorio: "/lineas/equipos-de-laboratorio-clinico.html",
     psicomotricidad: "/lineas/modulos-de-psicomotricidad-infantil.html",
     "evaluacion-psicologica": "/lineas/test-psicologicos-peru.html",
-    "desarrollo-infantil": "/lineas/evaluacion-desarrollo-infantil.html"
+    "desarrollo-infantil": "/lineas/evaluacion-desarrollo-infantil.html",
+    "instrumental-quirurgico": "/lineas/instrumental-quirurgico-peru.html"
 };
 function urlLinea(clave) {
     return PAGINAS_LINEA[clave] || `/productos.html#${clave}`;

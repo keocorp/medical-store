@@ -799,6 +799,7 @@ const PRODUCTOS = [
     },
     {
         "id": "wais4",
+        "solicitarFicha": true,
         "nuevo": true,
         "nombre": "Escala de inteligencia de Wechsler para adultos",
         "marca": "Test",
@@ -898,6 +899,7 @@ const PRODUCTOS = [
     },
     {
         "id": "tap001",
+        "solicitarFicha": true,
         "nuevo": true,
         "nombre": "Batería TAP para evaluación del desarrollo infantil",
         "marca": "Medstep",

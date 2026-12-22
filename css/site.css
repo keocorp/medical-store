@@ -5203,3 +5203,13 @@ header .dropdown .dropdown-content {
   line-height: 1.5;
 }
 .linea-lista li::marker { color: var(--accent); }
+
+/* Acerca: lista de líneas (22/12/2026) */
+#about .about-subtitulo{font-size:1.35rem;margin:40px 0 16px;color:var(--ink)}
+.about-lineas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.about-lineas a{display:flex;flex-direction:column;gap:2px;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;transition:border-color .2s ease,background-color .2s ease}
+.about-lineas a:hover,.about-lineas a:focus-visible{border-color:var(--accent);background:var(--paper)}
+.about-lineas b{font-weight:600;font-size:.98rem}
+.about-lineas span{font-size:.85rem;color:var(--muted)}
+@media (max-width:900px){.about-lineas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.about-lineas{grid-template-columns:1fr}}

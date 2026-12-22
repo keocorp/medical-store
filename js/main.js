@@ -218,6 +218,7 @@ function crearModalHTML(p) {
             ${p.ficha ? `<a href="${p.ficha}" target="_blank" rel="noopener" class="btn">
                 ${iconoBoton(p.ficha.endsWith(".pdf") ? "pdf" : "externo")} ${p.etiquetaFicha || "Ver ficha técnica (PDF)"}
             </a>` : ""}
+            ${!p.ficha && p.solicitarFicha ? `<a href="${enlaceWhatsApp(`Hola, quisiera recibir la ficha técnica de ${p.nombre} — ${marcaModelo(p)}.`)}" target="_blank" rel="noopener" class="btn">${iconoBoton("pdf")} Solicitar ficha técnica</a>` : ""}
             ${p.catalogo ? `<a href="${p.catalogo}" target="_blank" rel="noopener" class="btn">${iconoBoton("pdf")} ${p.etiquetaCatalogo || "Catálogo AX-400/AX-500 (PDF)"}</a>` : ""}
         </div>
         <button class="quote-toggle quote-toggle--link" type="button" data-cotizar="${p.id}" aria-pressed="${seleccionCotizacion.has(p.id)}">${seleccionCotizacion.has(p.id) ? "En tu lista de cotización · Quitar" : "Añadir a mi lista para cotizar varios equipos"}</button>

@@ -232,6 +232,7 @@ ${encabezado}
                         <div class="equipo-actions">
                             <a class="btn primary" href="${whatsapp}" target="_blank" rel="noopener" ${medir(p.categoria, p)}>${iconoWhatsApp()} Cotizar por WhatsApp</a>
                             ${p.ficha ? `<a class="btn equipo-secondary" href="${esc(p.ficha)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaFicha || "Ficha técnica (PDF)")}</a>` : ""}
+                            ${!p.ficha && p.solicitarFicha ? `<a class="btn equipo-secondary" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Hola, quisiera recibir la ficha técnica de ${p.nombre} — ${nombreCompleto(p)}.`)}" target="_blank" rel="noopener" ${medir(p.categoria, p)}>${iconoPdf()} Solicitar ficha técnica</a>` : ""}
                             ${p.catalogo ? `<a class="btn equipo-secondary" href="${esc(p.catalogo)}" target="_blank" rel="noopener">${iconoPdf()} ${esc(p.etiquetaCatalogo || "Catálogo (PDF)")}</a>` : ""}
                         </div>
                         <button class="quote-toggle quote-toggle--link" type="button" data-cotizar="${p.id}" aria-pressed="false">Añadir a mi lista para cotizar varios equipos</button>

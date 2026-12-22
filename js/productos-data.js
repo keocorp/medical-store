@@ -18,6 +18,7 @@
 const CATEGORIAS = {
     anestesia: "Anestesia",
     monitorizacion: "Monitorización del paciente",
+    "diagnostico-imagenes": "Diagnóstico por imágenes",
     laboratorio: "Laboratorio",
     refrigeracion: "Refrigeración",
     calentadores: "Calentadores de sangre",
@@ -1198,12 +1199,85 @@ const PRODUCTOS = [
             "Confirmar los parámetros y accesorios incluidos al cotizar"
         ]
     },
-    /* ------------- MEDSTEP: INSTRUMENTAL QUIRÚRGICO (20/12) ------------- */
+    /* ------------- EDAN: DIAGNÓSTICO POR IMÁGENES (22/12) ------------- */
+    {
+        "id": "ax3",
+        "nuevo": true,
+        "nombre": "Ecógrafo portátil tipo laptop",
+        "marca": "EDAN",
+        "modelo": "Acclarix AX3",
+        "categoria": "diagnostico-imagenes",
+        "imagen": "/images/productos/edan-acclarix-ax3.webp",
+        "notaImagen": "Se muestra con el carro opcional.",
+        "ficha": "/assets/pdf/edan-acclarix-ax3.pdf",
+        "etiquetaFicha": "Ficha técnica Acclarix AX3 (PDF, inglés)",
+        "resumen": "Ecógrafo Doppler color compacto, de 4.5 kg, para consultorio, emergencias y atención junto al paciente. Monitor de 15.6 pulgadas, pantalla táctil de 10.1 pulgadas y hasta dos baterías. Se cotiza según tu requerimiento y configuración.",
+        "specs": [
+            ["Tipo", "Portátil tipo laptop; carro opcional"],
+            ["Aplicaciones", "Abdomen, ginecología y obstetricia, cardiología, vascular, partes pequeñas, musculoesquelético, urología y bloqueo de nervios"],
+            ["Monitor", "15.6 pulgadas LED, 1920 × 1080; se abre de 0° a 180°"],
+            ["Pantalla táctil", "10.1 pulgadas, con control por gestos"],
+            ["Puertos de transductor", "2 activos; con el módulo MTC, hasta 4 transductores conectados"],
+            ["Batería", "Hasta 2 baterías de litio: unas 1.5 h de examen con una y 3 h con dos"],
+            ["Peso", "4.5 kg o menos, sin batería ni accesorios"],
+            ["Medidas", "395 × 385 × 64 mm"],
+            ["Almacenamiento", "SSD de 120 GB, 512 GB, 1 TB o 2 TB"],
+            ["Conectividad", "HDMI, USB 3.0, 2 USB 2.0, Ethernet y S-Video; Wi-Fi opcional"],
+            ["Alimentación", "100-240 V, 50/60 Hz"]
+        ],
+        "caracteristicas": [
+            "Doppler color y pulsado, Doppler tisular (TDI), modo M anatómico y elastografía",
+            "Imagen 3D/4D y panorámica, según la configuración",
+            "Mediciones automáticas como Auto IMT, Auto OB y Auto NT",
+            "Optimización de imagen con una sola tecla en modo B, Doppler y color",
+            "Enciende en unos 30 segundos y sale del reposo en 6 segundos",
+            "Opcionales: carro, pedal, módulo de ECG, impresoras y guías de aguja",
+            "Transductores, software y accesorios se cotizan según tu requerimiento"
+        ]
+    },
+    {
+        "id": "lx85",
+        "nuevo": true,
+        "nombre": "Ecógrafo rodable 3D/4D",
+        "marca": "EDAN",
+        "modelo": "Acclarix LX85",
+        "categoria": "diagnostico-imagenes",
+        "imagen": "/images/productos/edan-acclarix-lx85.webp",
+        "ficha": "/assets/pdf/edan-acclarix-lx85.pdf",
+        "etiquetaFicha": "Ficha técnica Acclarix LX85 (PDF, inglés)",
+        "resumen": "Ecógrafo Doppler color de carro con imagen 3D/4D, para imagen general, ginecología, obstetricia y cardiología. Monitor de 21.5 pulgadas en brazo articulado, cinco puertos de transductor activos y panel regulable en altura. Se cotiza según tu requerimiento y configuración.",
+        "specs": [
+            ["Tipo", "Rodable, de carro, con 4 ruedas con freno"],
+            ["Aplicaciones", "Imagen general, ginecología y obstetricia, cardiología, vascular, partes pequeñas y musculoesquelético"],
+            ["Monitor", "21.5 pulgadas LED, 1920 × 1080 (23.8 pulgadas opcional), en brazo articulado que gira ±90°"],
+            ["Pantalla táctil", "Configurable e inclinable 20°"],
+            ["Puertos de transductor", "5 activos, con selección electrónica"],
+            ["Panel de control", "Sube y baja 20 cm con motor eléctrico y gira ±90°"],
+            ["Batería", "2 baterías de litio: unos 80 minutos de examen"],
+            ["Peso", "85 kg o menos"],
+            ["Medidas", "1776 × 550 × 828 mm (alto × ancho × fondo)"],
+            ["Arquitectura", "128 canales físicos; procesador i3 de cuatro núcleos y 32 GB de memoria"],
+            ["Almacenamiento", "SSD de 500 GB; 1 TB o 2 TB opcional"],
+            ["Conectividad", "HDMI, DVI, VGA, 4 USB 3.0, 3 USB 2.0 y Ethernet"],
+            ["Alimentación", "100-240 V, 50/60 Hz"]
+        ],
+        "caracteristicas": [
+            "Imagen 3D/4D, panorámica y Synsight (enfoque sintético)",
+            "Elastografía strain, contraste, eco de estrés y función de ECG",
+            "Flujo de alta resolución (HRFI) y de microflujo (MFI)",
+            "Mediciones automáticas: biometría fetal (eOB), Auto IMT y Auto NT",
+            "eLearn: guías en pantalla para obstetricia, bloqueo de nervios y abdomen",
+            "Teclado retráctil y apoyapiés",
+            "Transductores, software y accesorios se cotizan según tu requerimiento"
+        ]
+    },
+    /* -------- INSTRUMENTAL QUIRÚRGICO (20/12; sin marca visible desde 22/12) -------- */
     {
         "id": "setcuraciones",
         "nuevo": true,
         "nombre": "Instrumental para curación de heridas",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-curaciones",
         "modelo": "Set de curaciones",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-curaciones.webp",
@@ -1254,7 +1328,8 @@ const PRODUCTOS = [
         "id": "setpuntos",
         "nuevo": true,
         "nombre": "Instrumental para retirar suturas",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-retiro-de-puntos",
         "modelo": "Set de retiro de puntos",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-retiro-de-puntos.webp",
@@ -1305,7 +1380,8 @@ const PRODUCTOS = [
         "id": "setsuturas",
         "nuevo": true,
         "nombre": "Instrumental para suturar heridas",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-suturas",
         "modelo": "Set de suturas",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-suturas.webp",
@@ -1355,8 +1431,9 @@ const PRODUCTOS = [
     {
         "id": "setmenor",
         "nuevo": true,
-        "nombre": "Instrumental para cirugía menor",
-        "marca": "Medstep",
+        "nombre": "Instrumental para pequeñas intervenciones quirúrgicas",
+        "marca": "",
+        "slug": "medstep-set-de-pequenas-intervenciones",
         "modelo": "Set de pequeñas intervenciones",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-pequenas-intervenciones.webp",
@@ -1407,7 +1484,8 @@ const PRODUCTOS = [
         "id": "setdiu",
         "nuevo": true,
         "nombre": "Instrumental ginecológico para planificación familiar",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-insercion-y-retiro-de-diu",
         "modelo": "Set de inserción y retiro de DIU",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-insercion-retiro-diu.webp",
@@ -1458,7 +1536,8 @@ const PRODUCTOS = [
         "id": "setlegrado",
         "nuevo": true,
         "nombre": "Instrumental ginecológico para procedimientos uterinos",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-legrado-uterino",
         "modelo": "Set de legrado uterino",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-legrado-uterino.webp",
@@ -1509,7 +1588,8 @@ const PRODUCTOS = [
         "id": "setojo",
         "nuevo": true,
         "nombre": "Microinstrumental oftalmológico",
-        "marca": "Medstep",
+        "marca": "",
+        "slug": "medstep-set-de-extraccion-de-cuerpo-extrano",
         "modelo": "Set de extracción de cuerpo extraño",
         "categoria": "instrumental-quirurgico",
         "imagen": "/images/productos/medstep-set-extraccion-cuerpo-extrano.webp",
@@ -1555,14 +1635,487 @@ const PRODUCTOS = [
             "Modelos, medidas y composición según las necesidades de cada cliente",
             "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
         ]
-    }
+    },
+    {
+        "id": "setparto",
+        "nuevo": true,
+        "nombre": "Instrumental obstétrico para la atención del parto",
+        "marca": "",
+        "slug": "set-para-parto",
+        "modelo": "Set para parto",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-parto.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-parto.pdf",
+        "etiquetaFicha": "Catálogo Set para parto (PDF)",
+        "resumen": "Set de instrumental obstétrico para la asistencia profesional del parto. Reúne piezas de prensión, hemostasia, sujeción y corte, con instrumental específico para el cordón umbilical.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Salas de parto y establecimientos de salud con atención obstétrica"
+            ],
+            [
+                "Componentes",
+                "7 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Pinza quirúrgica estándar con dientes<br>Pinza Ochsner-Kocher recta<br>Pinza portaesponja Foerster curva<br>Portaagujas Mayo-Hegar<br>Tijera curva para cordón umbilical<br>Tijera Mayo recta de punta roma<br>Tijera de episiotomía Braun-Stadler"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la atención profesional del parto",
+            "Incluye tijera para cordón umbilical y tijera de episiotomía",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setgineco",
+        "nuevo": true,
+        "nombre": "Instrumental para exploración ginecológica",
+        "marca": "",
+        "slug": "set-para-examen-ginecologico",
+        "modelo": "Set para examen ginecológico",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-examen-ginecologico.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-examen-ginecologico.pdf",
+        "etiquetaFicha": "Catálogo Set para examen ginecológico (PDF)",
+        "resumen": "Set de instrumental para exámenes ginecológicos especializados. Reúne piezas de exposición, exploración, sujeción y toma de muestras cuando corresponda.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios, servicios hospitalarios de ginecología y áreas de evaluación especializada"
+            ],
+            [
+                "Componentes",
+                "10 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Separadores vaginales Sims<br>Separador Heaney<br>Fórceps obstétrico Simpson<br>Histerómetro Sims graduado<br>Espéculo vaginal Jackson<br>Pinza de biopsia Thoms-Gaylor<br>Cureta de biopsia Novak<br>Pinza cervical Museux<br>Pinza cervical Schroeder<br>Pinza de campo Backhaus"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para exámenes ginecológicos especializados",
+            "Incluye pinza y cureta para toma de biopsia",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setcuello",
+        "nuevo": true,
+        "nombre": "Instrumental para evaluación del cuello uterino",
+        "marca": "",
+        "slug": "set-para-revision-del-cuello-uterino",
+        "modelo": "Set para revisión del cuello uterino",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-revision-cuello-uterino.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-revision-cuello-uterino.pdf",
+        "etiquetaFicha": "Catálogo Set para revisión del cuello uterino (PDF)",
+        "resumen": "Set de instrumental para la valoración profesional del cuello uterino. Incluye valvas vaginales, histerómetro e instrumental de prensión y exposición.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios, servicios hospitalarios y unidades de procedimientos ginecológicos"
+            ],
+            [
+                "Componentes",
+                "9 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Histerómetro Sims maleable y graduado<br>Valvas vaginales Sims<br>Pinza de anillo Foerster curva<br>Pinza de anillo Foerster recta<br>Pinza de disección larga recta sin dientes<br>Pinza de garfio Schroeder recta<br>Pinza de garfios Museux curva<br>Pinza de garfios Teale curva<br>Pinza Bozemann-Douglas curva"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la valoración del cuello uterino",
+            "Valvas, histerómetro y pinzas de garfio para exposición y prensión",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setcirugia",
+        "nuevo": true,
+        "nombre": "Instrumental para cirugía menor",
+        "marca": "",
+        "slug": "set-de-cirugia-menor",
+        "modelo": "Set de cirugía menor",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-cirugia-menor.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-cirugia-menor.pdf",
+        "etiquetaFicha": "Catálogo Set de cirugía menor (PDF)",
+        "resumen": "Set amplio de instrumental para procedimientos quirúrgicos de menor complejidad. Reúne corte, disección, hemostasia, separación y sutura, con riñonera y vaso graduado.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Urgencia, emergencia y cirugía"
+            ],
+            [
+                "Dónde se usa",
+                "Servicios de cirugía menor, urgencias y atención ambulatoria"
+            ],
+            [
+                "Componentes",
+                "15 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Estilete doble abotonado<br>Mangos de bisturí<br>Pinza de campo Backhaus<br>Pinzas de disección Adson y estándar<br>Separadores Farabeuf de doble extremo<br>Pinzas hemostáticas Kelly y Crile<br>Pinzas Halsted-Mosquito rectas y curvas<br>Portaagujas Mayo-Hegar<br>Tijeras Metzenbaum curvas<br>Tijeras Mayo rectas y curvas, puntas romas<br>Separadores Volkmann de dientes romos<br>Riñonera de acero inoxidable<br>Recipiente colector o vaso graduado<br>Pinzas Rochester-Pean curvas<br>Separadores Roux"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para cirugía menor, urgencias y atención ambulatoria",
+            "Corte, disección, hemostasia, separación y sutura, con separadores Farabeuf, Volkmann y Roux",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setmuestras",
+        "nuevo": true,
+        "nombre": "Instrumental para exploración ginecológica y toma de muestras",
+        "marca": "",
+        "slug": "set-de-toma-de-muestras-gineco-obstetricas",
+        "modelo": "Set de toma de muestras gineco-obstétricas",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-toma-de-muestras-gineco-obstetricas.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-toma-de-muestras-gineco-obstetricas.pdf",
+        "etiquetaFicha": "Catálogo Set de toma de muestras gineco-obstétricas (PDF)",
+        "resumen": "Set de instrumental para explorar el cuello uterino y obtener muestras ginecológicas. Reúne elementos de exposición, acceso al canal endocervical y toma de biopsias.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios y servicios de ginecología"
+            ],
+            [
+                "Componentes",
+                "7 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Espéculos vaginales Graves<br>Espéculos vaginales Pederson<br>Instrumental uterino Emmett curvo<br>Espéculos endocervicales Kogan<br>Cureta de biopsia endocervical Kevorkian<br>Sacabocados de biopsia cervical Tischler<br>Sacabocados de biopsia ginecológico"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la exploración del cuello uterino y la toma de muestras",
+            "Incluye cureta endocervical y sacabocados de biopsia",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setleep",
+        "nuevo": true,
+        "nombre": "Instrumental auxiliar para crioterapia y LEEP",
+        "marca": "",
+        "slug": "set-de-crioterapia-y-cono-leep",
+        "modelo": "Set de crioterapia y cono LEEP",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-crioterapia-cono-leep.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-crioterapia-cono-leep.pdf",
+        "etiquetaFicha": "Catálogo Set de crioterapia y cono LEEP (PDF)",
+        "resumen": "Set de instrumental de apoyo para exponer, visualizar y manipular el cuello uterino en procedimientos de crioterapia y escisión electroquirúrgica con asa (LEEP).",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Consultorios y servicios de ginecología que realizan crioterapia o LEEP"
+            ],
+            [
+                "Componentes",
+                "6 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Retractores vaginales<br>Espéculos vaginales<br>Espéculos endocervicales<br>Separadores vaginales<br>Tenáculos<br>Ganchos"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para procedimientos de crioterapia y cono LEEP",
+            "Instrumental de exposición, visualización y manipulación del cuello uterino",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setcesarea",
+        "nuevo": true,
+        "nombre": "Instrumental obstétrico y quirúrgico para cesárea",
+        "marca": "",
+        "slug": "set-de-laparotomia-cesarea",
+        "modelo": "Set de laparotomía cesárea",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-laparotomia-cesarea.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-laparotomia-cesarea.pdf",
+        "etiquetaFicha": "Catálogo Set de laparotomía cesárea (PDF)",
+        "resumen": "Set de instrumental para la cirugía cesárea. Reúne piezas de aspiración, exposición, prensión, disección, hemostasia y sutura, además de instrumentos específicos de asistencia obstétrica.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Ginecología y obstetricia"
+            ],
+            [
+                "Dónde se usa",
+                "Centros quirúrgicos y salas de operaciones con atención obstétrica"
+            ],
+            [
+                "Componentes",
+                "21 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Cánula de aspiración Yankauer<br>Clamp uterino Green-Armytage recto<br>Elevador obstétrico Sellheim tipo palanca<br>Fórceps obstétrico Piper<br>Mango de bisturí<br>Pinzas de campo Backhaus<br>Pinzas de disección estándar con y sin dientes<br>Pinza hemostática Meeker acodada<br>Pinzas hemostáticas Kelly curvas<br>Pinzas hemostáticas Kocher rectas<br>Pinzas intestinales Allis<br>Pinza intestinal Babcock<br>Pinza de ligadura Baby Mixter curva<br>Pinzas de ligadura Overholt Mixter curvas de punta fina<br>Pinzas portaesponjas Foerster rectas y curvas<br>Portaagujas Mayo-Hegar con inserto de metal duro y mango dorado<br>Retractores abdominales Fritsch<br>Separador Farabeuf de doble extremo<br>Tijeras de disección Metzenbaum curvas<br>Tijera de cordón umbilical Busch<br>Tijeras Mayo rectas y curvas, de puntas romas"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la cirugía cesárea",
+            "Incluye fórceps Piper, elevador Sellheim, clamp uterino y tijera de cordón umbilical",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setlumbar",
+        "nuevo": true,
+        "nombre": "Instrumental y accesorios para punción lumbar",
+        "marca": "",
+        "slug": "set-para-puncion-lumbar",
+        "modelo": "Set para punción lumbar",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-puncion-lumbar.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-puncion-lumbar.pdf",
+        "etiquetaFicha": "Catálogo Set para punción lumbar (PDF)",
+        "resumen": "Set auxiliar para procedimientos de punción lumbar. Incluye instrumental de prensión, accesorios de medición, jeringas y un manómetro espinal.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Procedimientos especializados"
+            ],
+            [
+                "Dónde se usa",
+                "Entornos clínicos y hospitalarios"
+            ],
+            [
+                "Componentes",
+                "4 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Pinza Rochester-Pean recta<br>Copa graduada de acero inoxidable<br>Jeringas de vidrio con conexión metálica Luer Lock<br>Manómetro espinal"
+            ],
+            [
+                "Material",
+                "Acero inoxidable; jeringas de vidrio con conexión metálica"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para procedimientos de punción lumbar",
+            "Incluye manómetro espinal y jeringas de vidrio Luer Lock",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
+    {
+        "id": "setdebrid",
+        "nuevo": true,
+        "nombre": "Instrumental para limpieza quirúrgica y manejo de heridas",
+        "marca": "",
+        "slug": "set-de-debridacion-y-limpieza-quirurgica",
+        "modelo": "Set de debridación y limpieza quirúrgica",
+        "categoria": "instrumental-quirurgico",
+        "imagen": "/images/productos/set-debridacion-limpieza-quirurgica.webp",
+        "notaImagen": "Imagen referencial del instrumental.",
+        "ficha": "/assets/pdf/set-debridacion-limpieza-quirurgica.pdf",
+        "etiquetaFicha": "Catálogo Set de debridación y limpieza quirúrgica (PDF)",
+        "resumen": "Set de instrumental para la limpieza quirúrgica y la debridación de tejidos. Incluye elementos de corte, disección, prensión, hemostasia, separación y sutura.",
+        "tituloSpecs": "Detalle del set",
+        "specs": [
+            [
+                "Especialidad",
+                "Urgencia, emergencia y cirugía"
+            ],
+            [
+                "Dónde se usa",
+                "Servicios de urgencias, emergencias y cirugía"
+            ],
+            [
+                "Componentes",
+                "10 tipos de instrumento"
+            ],
+            [
+                "Instrumentos del set",
+                "Mango de bisturí<br>Pinzas de campo Backhaus<br>Pinza de disección para tejidos con dientes<br>Pinza de disección estándar<br>Pinzas Halsted-Mosquito curvas y rectas<br>Pinzas hemostáticas Kelly curvas y rectas<br>Portaagujas Mayo-Hegar rectos<br>Separadores Farabeuf<br>Estiletes-sondas Doyen<br>Tijera Mayo curva"
+            ],
+            [
+                "Material",
+                "Instrumental quirúrgico de acero inoxidable"
+            ],
+            [
+                "Fabricante",
+                "SITEC (Pvt.) Ltd., con sistema de gestión de calidad certificado EN ISO 13485:2016"
+            ],
+            [
+                "Garantía",
+                "3 años, declarada por el fabricante"
+            ]
+        ],
+        "caracteristicas": [
+            "Para la limpieza quirúrgica y la debridación de tejidos",
+            "Corte, disección, prensión, hemostasia, separación y sutura",
+            "Marcado láser con la marca, el número de lote y el código del producto",
+            "Modelos, medidas y composición según las necesidades de cada cliente",
+            "Confirmar las cantidades, medidas y modelos incluidos al cotizar"
+        ]
+    },
 ];
 
 /* Dirección de la página propia de cada equipo (la genera scripts/generar-equipos.js).
    Ejemplo: COMEN AX-500 -> /equipos/comen-ax-500.html */
 function slugEquipo(p) {
+    if (p.slug) return p.slug;
     return `${p.marca} ${p.modelo}`.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
         .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+/* Marca y modelo como se muestran. Los sets de instrumental no muestran la marca. */
+function marcaModelo(p) {
+    return p.marca ? `${p.marca} ${p.modelo}` : p.modelo;
 }
 function urlEquipo(p) {
     return `/equipos/${slugEquipo(p)}.html`;
@@ -1596,6 +2149,8 @@ const DATOS_CLAVE = {
     edancx: "Pantallas de 10.1 a 15.6 pulgadas",
     edaniv: "Módulos según el paciente",
     iv100: "1.5 kg · batería de hasta 11 h",
+    ax3: "Portátil · 4.5 kg",
+    lx85: "3D/4D · monitor de 21.5 pulgadas",
     setcuraciones: "5 tipos de instrumento",
     setpuntos: "7 tipos de instrumento",
     setsuturas: "11 tipos de instrumento",
@@ -1603,6 +2158,15 @@ const DATOS_CLAVE = {
     setdiu: "8 tipos de instrumento",
     setlegrado: "12 tipos de instrumento",
     setojo: "8 tipos de instrumento",
+    setparto: "7 tipos de instrumento",
+    setgineco: "10 tipos de instrumento",
+    setcuello: "9 tipos de instrumento",
+    setcirugia: "15 tipos de instrumento",
+    setmuestras: "7 tipos de instrumento",
+    setleep: "6 tipos de instrumento",
+    setcesarea: "21 tipos de instrumento",
+    setlumbar: "4 tipos de instrumento",
+    setdebrid: "10 tipos de instrumento",
 };
 PRODUCTOS.forEach((p) => { p.datoClave = p.datoClave || DATOS_CLAVE[p.id] || ""; });
 
@@ -1614,13 +2178,24 @@ const PALABRAS_CLAVE = {
     edancx: { titulo: "Monitor multiparámetro EDAN CX10, CX12 y CX15 en Perú", alias: ["monitor multiparámetro", "monitor de signos vitales", "monitor de cabecera", "monitor de hospitalización"] },
     edaniv: { titulo: "Monitor modular para UCI EDAN iV12, iV15 e iV17 en Perú", alias: ["monitor multiparámetro modular", "monitor para UCI", "monitor para sala de operaciones", "monitor de cuidados intensivos"] },
     iv100: { titulo: "Monitor de transporte EDAN iV100 para ambulancia en Perú", alias: ["monitor de traslado", "monitor portátil de signos vitales", "monitor para ambulancia", "monitor multiparámetro portátil"] },
-    setcuraciones: { titulo: "Set de curaciones en Perú: instrumental para heridas | Medstep", alias: ["set de instrumental para curaciones", "equipo de curaciones", "kit de curación de heridas"] },
-    setpuntos: { titulo: "Set para retirar puntos en Perú con tijera Littauer | Medstep", alias: ["set de instrumental para retirar puntos", "equipo de retiro de puntos", "kit para retirar suturas"] },
-    setsuturas: { titulo: "Set de suturas en Perú: instrumental quirúrgico | Medstep", alias: ["set de instrumental para suturas", "equipo de sutura", "kit de sutura"] },
-    setmenor: { titulo: "Set de cirugía menor en Perú: instrumental | Medstep", alias: ["set de instrumental de pequeñas intervenciones quirúrgicas", "equipo de cirugía menor", "set de cirugía menor"] },
-    setdiu: { titulo: "Set de inserción y retiro de DIU en Perú | Medstep", alias: ["set de instrumental para inserción y retiro de DIU", "equipo de inserción de DIU", "kit de DIU"] },
-    setlegrado: { titulo: "Set de legrado uterino en Perú: instrumental | Medstep", alias: ["set de instrumental de legrado uterino", "equipo de legrado uterino", "curetas uterinas"] },
-    setojo: { titulo: "Set de extracción de cuerpo extraño ocular en Perú | Medstep", alias: ["set de instrumental para extracción de cuerpo extraño", "set oftalmológico", "instrumental oftalmológico"] },
+    ax3: { titulo: "Ecógrafo portátil EDAN Acclarix AX3 tipo laptop en Perú", alias: ["ecógrafo portátil", "ecógrafo laptop", "equipo de ultrasonido portátil", "ecógrafo Doppler color portátil"] },
+    lx85: { titulo: "Ecógrafo 3D/4D EDAN Acclarix LX85 en Perú", alias: ["ecógrafo 4D", "ecógrafo de carro", "ecógrafo Doppler color", "ecógrafo para ginecología y obstetricia"] },
+    setcuraciones: { titulo: "Set de curaciones en Perú: instrumental para heridas", alias: ["set de instrumental para curaciones", "equipo de curaciones", "kit de curación de heridas"] },
+    setpuntos: { titulo: "Set para retirar puntos en Perú con tijera Littauer", alias: ["set de instrumental para retirar puntos", "equipo de retiro de puntos", "kit para retirar suturas"] },
+    setsuturas: { titulo: "Set de suturas en Perú: instrumental quirúrgico", alias: ["set de instrumental para suturas", "equipo de sutura", "kit de sutura"] },
+    setmenor: { titulo: "Set de pequeñas intervenciones quirúrgicas en Perú", alias: ["set de instrumental de pequeñas intervenciones quirúrgicas", "set para procedimientos menores"] },
+    setparto: { titulo: "Set de parto en Perú: instrumental obstétrico", alias: ["set de instrumental para parto", "equipo de parto", "instrumental obstétrico"] },
+    setgineco: { titulo: "Set de examen ginecológico en Perú: instrumental", alias: ["set de instrumental para examen ginecológico", "equipo de exploración ginecológica", "instrumental ginecológico"] },
+    setcuello: { titulo: "Set de revisión del cuello uterino en Perú", alias: ["set de instrumental para revisión del cuello uterino", "set de revisión de cérvix", "instrumental ginecológico"] },
+    setmuestras: { titulo: "Set de toma de muestras gineco-obstétricas en Perú", alias: ["set de instrumental para toma de muestras", "set de biopsia cervical", "instrumental para toma de Papanicolaou"] },
+    setleep: { titulo: "Set de crioterapia y cono LEEP en Perú: instrumental", alias: ["set de instrumental para LEEP", "set de crioterapia de cuello uterino", "instrumental para cono LEEP"] },
+    setcesarea: { titulo: "Set de cesárea en Perú: instrumental de laparotomía", alias: ["set de instrumental para cesárea", "caja de cesárea", "equipo de laparotomía obstétrica"] },
+    setlumbar: { titulo: "Set de punción lumbar en Perú con manómetro espinal", alias: ["set de instrumental para punción lumbar", "equipo de punción lumbar", "kit de punción lumbar"] },
+    setdebrid: { titulo: "Set de debridación y limpieza quirúrgica en Perú", alias: ["set de instrumental para debridación", "equipo de limpieza quirúrgica", "set de desbridamiento"] },
+    setcirugia: { titulo: "Set de cirugía menor en Perú: instrumental quirúrgico", alias: ["set de instrumental de cirugía menor", "equipo de cirugía menor", "caja de cirugía menor"] },
+    setdiu: { titulo: "Set de inserción y retiro de DIU en Perú", alias: ["set de instrumental para inserción y retiro de DIU", "equipo de inserción de DIU", "kit de DIU"] },
+    setlegrado: { titulo: "Set de legrado uterino en Perú: instrumental", alias: ["set de instrumental de legrado uterino", "equipo de legrado uterino", "curetas uterinas"] },
+    setojo: { titulo: "Set de extracción de cuerpo extraño ocular en Perú", alias: ["set de instrumental para extracción de cuerpo extraño", "set oftalmológico", "instrumental oftalmológico"] },
     wppsi4: { titulo: "Test WPPSI-IV en Perú: escala Wechsler de 2 a 7 años", alias: ["test de inteligencia para niños", "prueba de CI preescolar", "test Wechsler preescolar", "WPPSI 4"] },
     wisc5: { titulo: "Test WISC-V en Perú: escala Wechsler de 6 a 16 años", alias: ["test de inteligencia para niños y adolescentes", "prueba de coeficiente intelectual (CI)", "test Wechsler para niños", "WISC 5"] },
     wais4: { titulo: "Test WAIS-IV en Perú: escala Wechsler para adultos", alias: ["test de inteligencia para adultos", "prueba de coeficiente intelectual (CI)", "test Wechsler para adultos", "WAIS 4"] },
@@ -1642,6 +2217,7 @@ PRODUCTOS.forEach((p) => { const k = PALABRAS_CLAVE[p.id] || {}; p.alias = k.ali
    Las que no figuran aquí siguen abriendo el catálogo con su filtro. */
 const PAGINAS_LINEA = {
     monitorizacion: "/lineas/monitores-de-paciente.html",
+    "diagnostico-imagenes": "/lineas/ecografos-peru.html",
     refrigeracion: "/lineas/refrigeradores-para-farmacia-y-laboratorio.html",
     calentadores: "/lineas/calentadores-de-sangre-e-infusion.html",
     esterilizadores: "/lineas/autoclaves-de-sobremesa.html",

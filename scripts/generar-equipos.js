@@ -42,7 +42,7 @@ const ctx = {};
 vm.createContext(ctx);
 vm.runInContext(
     fs.readFileSync(path.join(RAIZ, "js/productos-data.js"), "utf8") +
-        ";this.PRODUCTOS=PRODUCTOS;this.CATEGORIAS=CATEGORIAS;this.MOSTRAR_MARCA=MOSTRAR_MARCA;this.urlEquipo=urlEquipo;this.PAGINAS_LINEA=PAGINAS_LINEA;this.urlLinea=urlLinea;",
+        ";this.PRODUCTOS=PRODUCTOS;this.CATEGORIAS=CATEGORIAS;this.MOSTRAR_MARCA=MOSTRAR_MARCA;this.urlEquipo=urlEquipo;this.marcaModelo=marcaModelo;this.PAGINAS_LINEA=PAGINAS_LINEA;this.urlLinea=urlLinea;",
     ctx
 );
 const { PRODUCTOS, CATEGORIAS, urlEquipo, PAGINAS_LINEA, urlLinea } = ctx;
@@ -54,7 +54,7 @@ const esc = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 const escValor = (t) => esc(t).replace(/&lt;br&gt;/g, "<br>");
 const recortar = (t, n) => (t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n - 1)).replace(/[,;:.]$/, "") + "…");
 const abs = (u) => (/^https?:/.test(u) ? u : DOMINIO + u);
-const nombreCompleto = (p) => `${p.marca} ${p.modelo}`;
+const nombreCompleto = (p) => ctx.marcaModelo(p);
 
 /* --- Plantilla: encabezado y pie de about.html con rutas absolutas -------- */
 const base = fs.readFileSync(path.join(RAIZ, "about.html"), "utf8");
@@ -75,13 +75,16 @@ function iconoPdf() {
 /* --- Lo que incluye cada equipo (igual que la franja del inicio) --------- */
 const icono = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 const COMPROMISOS = [
-    [icono('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.3-.5-.5-2.3Z"/>'), "Instalación incluida en el precio"],
-    [icono('<path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/>'), "Capacitación a tu personal"],
+    [icono('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.3-.5-.5-2.3Z"/>'), "Implementación coordinada contigo"],
+    [icono('<path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/>'), "Capacitación a tu personal vía remota"],
     [icono('<path d="M12 3 5 6v5c0 4.4 3 8.2 7 10 4-1.8 7-5.6 7-10V6Z"/><path d="m9 12 2 2 4-4"/>'), "Garantía de 12 meses"],
     [icono('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), "Respuesta en menos de 24 h hábiles"],
 ];
+/* Lo que se muestra en los equipos sin condiciones propias. La instalación ya no se
+   ofrece incluida (22/12): el primer elemento solo presta su ícono al software. */
+const COMPROMISOS_GENERALES = COMPROMISOS.slice(1);
 
-/* Software (PACS/RIS): sin instalación ni garantía fijas; se definen al cotizar,
+/* Software (PACS/RIS): sin garantía fija; se definen al cotizar,
    igual que en la página de la línea. */
 const COMPROMISOS_SOFTWARE = [
     [COMPROMISOS[0][0], "Implementación coordinada contigo"],
@@ -107,9 +110,16 @@ const COMPROMISOS_DESARROLLO = [
     [COMPROMISOS[2][0], "Componentes y colores según stock"],
     COMPROMISOS[3],
 ];
-/* Monitores EDAN: instalación y garantía aún sin confirmar por la empresa. */
+/* Monitores EDAN: garantía aún sin confirmar por la empresa. */
 const COMPROMISOS_MONITORES = [
-    [COMPROMISOS[0][0], "Instalación y capacitación según cotización"],
+    COMPROMISOS[1],
+    [COMPROMISOS[2][0], "Garantía y accesorios según cotización"],
+    COMPROMISOS[3],
+];
+/* Ecógrafos EDAN: se cotizan según el requerimiento y la configuración del cliente. */
+const COMPROMISOS_ECOGRAFOS = [
+    [icono('<path d="M4 7h16M4 12h10M4 17h7"/>'), "Configuración según tu requerimiento"],
+    COMPROMISOS[1],
     [COMPROMISOS[2][0], "Garantía y accesorios según cotización"],
     COMPROMISOS[3],
 ];
@@ -122,12 +132,13 @@ const COMPROMISOS_INSTRUMENTAL = [
 const COMPROMISOS_POR_CATEGORIA = {
     "instrumental-quirurgico": [COMPROMISOS_INSTRUMENTAL, "Condiciones del set"],
     monitorizacion: [COMPROMISOS_MONITORES, "Condiciones del monitor"],
+    "diagnostico-imagenes": [COMPROMISOS_ECOGRAFOS, "Condiciones del ecógrafo"],
     "tecnologia-informacion": [COMPROMISOS_SOFTWARE, "Condiciones del software"],
     psicomotricidad: [COMPROMISOS_PSICOMOTRICIDAD, "Condiciones del módulo"],
     "evaluacion-psicologica": [COMPROMISOS_EVALUACION, "Condiciones de la prueba"],
     "desarrollo-infantil": [COMPROMISOS_DESARROLLO, "Condiciones de la batería"],
 };
-const compromisosDe = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [COMPROMISOS])[0];
+const compromisosDe = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [COMPROMISOS_GENERALES])[0];
 const etiquetaCompromisos = (p) => (COMPROMISOS_POR_CATEGORIA[p.categoria] || [, "Incluido con el equipo"])[1];
 
 /* --- Página de un equipo ------------------------------------------------ */
@@ -438,7 +449,7 @@ ${t.cotizar.lista.map((x) => `                    <li>${esc(x)}</li>`).join("\n"
 ${t.criterios.map(([k, v]) => `                    <div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("\n")}
                 </dl>
 ${t.compromisos ? `                <ul class="equipo-incluye linea-incluye" aria-label="Incluido con cada equipo">
-${COMPROMISOS.map(([icono, texto]) => `                    <li>${icono}${texto}</li>`).join("\n")}
+${COMPROMISOS_GENERALES.map(([icono, texto]) => `                    <li>${icono}${texto}</li>`).join("\n")}
                 </ul>` : ""}
             </div>
         </section>

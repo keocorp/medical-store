@@ -33,25 +33,50 @@ module.exports = {
         compromisos: false,
     },
 
-    "instrumental-quirurgico": {
-        titulo: "Instrumental quirúrgico en Perú: sets por procedimiento | Medstep",
-        h1: "Instrumental quirúrgico",
-        descripcion: "Instrumental quirúrgico Medstep en acero inoxidable: sets de curaciones, suturas, cirugía menor, DIU, legrado y oftalmología. Compara y cotiza en todo el Perú.",
+    "diagnostico-imagenes": {
+        titulo: "Ecógrafos en Perú: portátil y 3D/4D | EDAN Acclarix",
+        h1: "Diagnóstico por imágenes",
+        descripcion: "Ecógrafos EDAN Acclarix: AX3 portátil tipo laptop y LX85 rodable con 3D/4D. Configuración a tu medida y cotización en Lima y todo el Perú.",
         intro: [
-            "Sets de instrumental quirúrgico Medstep en acero inoxidable, armados por procedimiento para tópicos, consultorios, urgencias y centros quirúrgicos.",
-            "Hay siete: curaciones, retiro de puntos, suturas, pequeñas intervenciones, inserción y retiro de DIU, legrado uterino y extracción de cuerpo extraño ocular. Los modelos, las medidas y la composición se adaptan a lo que necesite tu servicio.",
+            "Ecógrafos Doppler color EDAN de la serie Acclarix para consultorios, clínicas y hospitales: imagen general, ginecología y obstetricia, cardiología y vascular.",
+            "Hay dos opciones: el AX3, portátil tipo laptop de 4.5 kg, y el LX85, rodable, con imagen 3D/4D y monitor de 21.5 pulgadas. Cada ecógrafo se cotiza según tu requerimiento: los transductores, el software y los accesorios se eligen para las aplicaciones que vas a realizar.",
+        ],
+        comparar: ["Tipo", "Monitor", "Puertos de transductor", "Batería", "Peso"],
+        criterios: [
+            ["Dónde lo vas a usar", "Si te desplazas entre consultorios, áreas o sedes, o atiendes en emergencias, el AX3 portátil. Para una sala fija de ecografía con alto flujo de pacientes, el LX85 rodable."],
+            ["Tipo de estudios", "Para obstetricia con 3D/4D, cardiología avanzada o estudios largos, el LX85 ofrece más puertos y un monitor más grande. Para exámenes generales y procedimientos guiados, el AX3 es suficiente."],
+            ["Transductores", "La cantidad y el tipo de transductores dependen de tus aplicaciones: convexo para abdomen y obstetricia, lineal para partes pequeñas y vascular, sectorial para cardiología y endocavitario para ginecología."],
+            ["Configuración y presupuesto", "El precio depende de la configuración. Cuéntanos qué estudios harás y armamos la propuesta con lo que necesitas, sin pagar por lo que no vas a usar."],
+        ],
+        faq: [
+            ["¿Qué diferencia hay entre el AX3 y el LX85?", "El AX3 es portátil tipo laptop: pesa 4.5 kg, tiene 2 puertos de transductor activos y funciona con batería. El LX85 es de carro: tiene 5 puertos activos, monitor de 21.5 pulgadas en brazo articulado, imagen 3D/4D y panel regulable en altura."],
+            ["¿El precio incluye los transductores?", "La cotización se arma según tu requerimiento y la configuración que elijas: transductores, software y accesorios. Así cada propuesta incluye lo que vas a usar."],
+            ["¿Funcionan con batería?", "Sí. El AX3 admite hasta dos baterías, con unas 3 horas de examen; el LX85 tiene dos baterías con unos 80 minutos, útiles para moverlo sin apagarlo."],
+            ["¿Incluyen capacitación?", "Sí, capacitamos a tu personal vía remota. Además, ambos equipos traen eLearn, con guías de escaneo en pantalla."],
+        ],
+        cotizar: { titulo: "Para cotizar tu ecógrafo", texto: "La cotización depende de tu requerimiento y de la configuración. Envíanos por WhatsApp:", lista: ["El modelo que te interesa, o si necesitas portátil o rodable", "Los estudios que vas a realizar (abdomen, obstetricia, cardiología, vascular, etc.)", "Los transductores o accesorios que ya sabes que necesitas", "Tipo de establecimiento y ciudad de entrega"] },
+        compromisos: false,
+    },
+
+    "instrumental-quirurgico": {
+        titulo: "Instrumental quirúrgico en Perú: sets por procedimiento",
+        h1: "Instrumental quirúrgico",
+        descripcion: "Instrumental quirúrgico en acero inoxidable: 16 sets de curaciones, suturas, cirugía menor, cesárea, ginecología, punción lumbar y oftalmología. Cotiza en todo el Perú.",
+        intro: [
+            "Sets de instrumental quirúrgico en acero inoxidable, armados por procedimiento para tópicos, consultorios, urgencias y centros quirúrgicos.",
+            "Hay dieciséis: curaciones, retiro de puntos, suturas, debridación y limpieza quirúrgica, pequeñas intervenciones, cirugía menor, punción lumbar, parto, laparotomía cesárea, examen ginecológico, revisión del cuello uterino, toma de muestras gineco-obstétricas, crioterapia y cono LEEP, inserción y retiro de DIU, legrado uterino y extracción de cuerpo extraño ocular. Los modelos, las medidas y la composición se adaptan a lo que necesite tu servicio.",
         ],
         unidades: "sets",
         comparar: ["Especialidad", "Dónde se usa", "Componentes"],
         criterios: [
-            ["Procedimiento", "Para heridas y apósitos, el set de curaciones. Para cerrar heridas, el de suturas, y para el control posterior, el de retiro de puntos. Si haces procedimientos quirúrgicos menores, el de pequeñas intervenciones reúne corte, hemostasia, separación y sutura."],
-            ["Especialidad", "En ginecología y obstetricia hay dos sets: inserción y retiro de DIU, y legrado uterino. En oftalmología, el de extracción de cuerpo extraño."],
+            ["Procedimiento", "Para heridas y apósitos, el set de curaciones. Para cerrar heridas, el de suturas, y para el control posterior, el de retiro de puntos. Para procedimientos quirúrgicos menores hay dos: el de pequeñas intervenciones, más compacto, y el de cirugía menor, más completo, con separadores Volkmann y Roux, riñonera y vaso graduado. Para heridas que requieren limpieza quirúrgica, el de debridación; y para punción lumbar, su set con manómetro espinal."],
+            ["Especialidad", "En ginecología y obstetricia hay ocho sets: parto, laparotomía cesárea, examen ginecológico, revisión del cuello uterino, toma de muestras, crioterapia y cono LEEP, inserción y retiro de DIU, y legrado uterino. En oftalmología, el de extracción de cuerpo extraño."],
             ["Composición y medidas", "Cada set parte de una lista base. Puedes pedir otros modelos, medidas o cantidades por pieza según el protocolo de tu establecimiento."],
             ["Rotación y esterilización", "Calcula cuántos sets usas por turno y cuánto demora tu ciclo de limpieza y esterilización, para no quedarte sin instrumental listo."],
         ],
         faq: [
             ["¿De qué material es el instrumental?", "De acero inoxidable. Según el fabricante, la mayoría de las piezas es de acero de grado 420 y algunas son de la serie 300, según su uso."],
-            ["¿Qué certificación tiene el fabricante?", "SITEC (Pvt.) Ltd., que fabrica el instrumental Medstep, tiene su sistema de gestión de calidad certificado con la norma EN ISO 13485:2016 por TÜV AUSTRIA. El certificado indica vigencia hasta el 23 de septiembre de 2027."],
+            ["¿Qué certificación tiene el fabricante?", "SITEC (Pvt.) Ltd., que fabrica este instrumental, tiene su sistema de gestión de calidad certificado con la norma EN ISO 13485:2016 por TÜV AUSTRIA. El certificado indica vigencia hasta el 23 de septiembre de 2027."],
             ["¿Qué garantía tiene?", "El fabricante declara 3 años de garantía para su instrumental quirúrgico. Las condiciones se confirman en la cotización."],
             ["¿Se puede cambiar el contenido de un set?", "Sí. Los modelos, las medidas y la composición se adaptan a las necesidades de cada cliente. Envíanos tu lista y la revisamos."],
             ["¿Se puede esterilizar en autoclave?", "La limpieza, la desinfección y la esterilización en autoclave deben seguir las instrucciones de uso del fabricante para cada instrumento. También tenemos autoclaves de sobremesa."],

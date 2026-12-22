@@ -55,6 +55,7 @@ function iconoCategoria(clave) {
         refrigeracion: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 9h14M8 5v1M8 12v4"/>',
         calentadores: '<path d="M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0c0-5-5-9-7-13Z M9 15a3 3 0 0 0 3 3"/>',
         esterilizadores: '<rect x="2" y="5" width="20" height="14" rx="3"/><circle cx="10" cy="12" r="4"/><path d="M18 9v1M18 14v1M5 19v2M19 19v2"/>',
+        'diagnostico-imagenes': '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 14a6 6 0 0 1 12 0M9.5 14a2.5 2.5 0 0 1 5 0"/>',
         'instrumental-quirurgico': '<circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 15.7 16 3M16 15.7 8 3"/>',
         'tecnologia-informacion': '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 10h3l2-3 3 6 2-3h2"/>',
         psicomotricidad: '<rect x="3" y="14" width="7" height="7" rx="1"/><path d="M10 21h11v-4c0-2-2-3-4-3h-7"/><circle cx="16" cy="6" r="3"/>',
@@ -143,11 +144,11 @@ const ICONO_MAS = '<svg class="qt-mas" viewBox="0 0 24 24" width="18" height="18
 const ICONO_OK = '<svg class="qt-ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 function crearCard(p) {
     const elegido = seleccionCotizacion.has(p.id);
-    const marca = MOSTRAR_MARCA ? `${p.marca} ${p.modelo}` : p.modelo;
+    const marca = MOSTRAR_MARCA ? marcaModelo(p) : p.modelo;
     const insignia = p.enPromocion ? `<p class="product-badge badge-promo">En promoción</p>` : p.nuevo ? `<p class="product-badge badge-new">Nuevo</p>` : "";
     return `
         <article class="equipo-card" data-category="${p.categoria}">
-            <div class="equipo-card-media">${insignia}<img src="${p.imagen}" alt="${p.nombre} ${p.marca} ${p.modelo}" loading="lazy"></div>
+            <div class="equipo-card-media">${insignia}<img src="${p.imagen}" alt="${p.nombre} ${marcaModelo(p)}" loading="lazy"></div>
             <div class="equipo-card-body">
                 <p class="equipo-card-cat">${iconoCategoria(p.categoria)}<span>${CATEGORIAS[p.categoria]}</span></p>
                 <h3><a class="equipo-card-link" href="${urlEquipo(p)}">${p.nombre}</a></h3>
@@ -193,11 +194,11 @@ function crearModalHTML(p) {
         .map(([nombre, valor]) => `<tr><th>${nombre}</th><td>${valor}</td></tr>`)
         .join("");
     const caracteristicas = p.caracteristicas.map((c) => `<li>${c}</li>`).join("");
-    const mensaje = `Hola, quiero cotizar el ${p.nombre} ${p.marca} ${p.modelo}`;
+    const mensaje = `Hola, quiero cotizar el ${p.nombre} ${marcaModelo(p)}`;
 
     return `
         <div class="product-detail-layout"><div class="product-detail-info">
-        <p class="modal-marca">${MOSTRAR_MARCA ? p.marca + " · " : ""}${CATEGORIAS[p.categoria]}</p>
+        <p class="modal-marca">${MOSTRAR_MARCA && p.marca ? p.marca + " · " : ""}${CATEGORIAS[p.categoria]}</p>
         <h2 id="product-title">${p.nombre}</h2>
         <p class="modal-modelo">${p.modeloDetalle || "Modelo " + p.modelo}</p>
         <a class="btn modal-page-link" href="${urlEquipo(p)}">Ver la página completa del equipo</a>
@@ -220,7 +221,7 @@ function crearModalHTML(p) {
             ${p.catalogo ? `<a href="${p.catalogo}" target="_blank" rel="noopener" class="btn">${iconoBoton("pdf")} ${p.etiquetaCatalogo || "Catálogo AX-400/AX-500 (PDF)"}</a>` : ""}
         </div>
         <button class="quote-toggle quote-toggle--link" type="button" data-cotizar="${p.id}" aria-pressed="${seleccionCotizacion.has(p.id)}">${seleccionCotizacion.has(p.id) ? "En tu lista de cotización · Quitar" : "Añadir a mi lista para cotizar varios equipos"}</button>
-        </div><div class="product-detail-photo">${p.enPromocion ? `<p class="promo-stock product-badge badge-promo">En promoción</p>` : p.nuevo ? `<p class="product-badge badge-new">Nuevo</p>` : ""}<button type="button" class="image-zoom" data-ampliar="${p.id}" aria-label="Ampliar foto de ${p.modelo}"><img class="modal-img" src="${p.imagen}" alt="${p.nombre} ${p.marca} ${p.modelo}"><span>Ampliar foto</span></button></div></div>
+        </div><div class="product-detail-photo">${p.enPromocion ? `<p class="promo-stock product-badge badge-promo">En promoción</p>` : p.nuevo ? `<p class="product-badge badge-new">Nuevo</p>` : ""}<button type="button" class="image-zoom" data-ampliar="${p.id}" aria-label="Ampliar foto de ${p.modelo}"><img class="modal-img" src="${p.imagen}" alt="${p.nombre} ${marcaModelo(p)}"><span>Ampliar foto</span></button></div></div>
     `;
 }
 
@@ -455,7 +456,7 @@ let temporizadorVaciado;
 
 /* Texto de la lista para WhatsApp y para el formulario de contacto. */
 function textoCotizacion(productos) {
-    return productos.map((p, i) => `${i + 1}. ${p.nombre} — ${p.marca} ${p.modelo} (cantidad: ${seleccionCotizacion.get(p.id)})`).join('\n');
+    return productos.map((p, i) => `${i + 1}. ${p.nombre} — ${marcaModelo(p)} (cantidad: ${seleccionCotizacion.get(p.id)})`).join('\n');
 }
 function actualizarCotizacion() {
     const productos = [...seleccionCotizacion.keys()].map(buscarProducto).filter(Boolean);
@@ -467,7 +468,7 @@ function actualizarCotizacion() {
     resumenCotizacion.querySelector('.quote-count').textContent = `${plural(productos.length, 'equipo seleccionado', 'equipos seleccionados')} · ${plural(unidades, 'unidad', 'unidades')}`;
     resumenCotizacion.querySelector('ul').innerHTML = productos.map(p => {
         const n = seleccionCotizacion.get(p.id);
-        return `<li><span>${p.nombre} · ${p.marca} ${p.modelo}</span><span class="quote-qty" role="group" aria-label="Cantidad de ${p.modelo}"><button type="button" data-cantidad="-1" data-id="${p.id}" aria-label="Quitar una unidad de ${p.modelo}"${n <= 1 ? ' disabled' : ''}>−</button><output aria-live="polite">${n}</output><button type="button" data-cantidad="1" data-id="${p.id}" aria-label="Agregar una unidad de ${p.modelo}"${n >= 99 ? ' disabled' : ''}>+</button></span><button type="button" class="quote-remove" data-cotizar="${p.id}" aria-label="Quitar ${p.modelo} de la cotización">Quitar</button></li>`;
+        return `<li><span>${p.nombre} · ${marcaModelo(p)}</span><span class="quote-qty" role="group" aria-label="Cantidad de ${p.modelo}"><button type="button" data-cantidad="-1" data-id="${p.id}" aria-label="Quitar una unidad de ${p.modelo}"${n <= 1 ? ' disabled' : ''}>−</button><output aria-live="polite">${n}</output><button type="button" data-cantidad="1" data-id="${p.id}" aria-label="Agregar una unidad de ${p.modelo}"${n >= 99 ? ' disabled' : ''}>+</button></span><button type="button" class="quote-remove" data-cotizar="${p.id}" aria-label="Quitar ${p.modelo} de la cotización">Quitar</button></li>`;
     }).join('');
     resumenCotizacion.querySelector('a').href = enlaceWhatsApp('Hola, quisiera una cotización de estos equipos:\n' + textoCotizacion(productos) + '\nPor favor, indíquenme disponibilidad y condiciones de entrega.');
     resumenCotizacion.querySelector('.quote-form-link').hidden = !!document.getElementById('cotizacion-formulario');
@@ -490,7 +491,7 @@ function actualizarCotizacion() {
     const bloqueFormulario = document.getElementById('cotizacion-formulario');
     if (bloqueFormulario) {
         bloqueFormulario.hidden = productos.length === 0;
-        bloqueFormulario.querySelector('ul').innerHTML = productos.map(p => `<li>${p.nombre} · ${p.marca} ${p.modelo} <b>× ${seleccionCotizacion.get(p.id)}</b></li>`).join('');
+        bloqueFormulario.querySelector('ul').innerHTML = productos.map(p => `<li>${p.nombre} · ${marcaModelo(p)} <b>× ${seleccionCotizacion.get(p.id)}</b></li>`).join('');
         bloqueFormulario.querySelector('input[type="hidden"]').value = textoCotizacion(productos);
     }
     guardarCotizacion();
@@ -509,8 +510,8 @@ document.addEventListener('click', e => {
         const p = buscarProducto(ampliar.dataset.ampliar);
         focoFoto = ampliar;
         visorFoto.querySelector('img').src = p.imagen;
-        visorFoto.querySelector('img').alt = `${p.nombre} ${p.marca} ${p.modelo}`;
-        visorFoto.querySelector('p').textContent = `${p.nombre} · ${p.marca} ${p.modelo}${p.notaImagen ? " — " + p.notaImagen : ""}`;
+        visorFoto.querySelector('img').alt = `${p.nombre} ${marcaModelo(p)}`;
+        visorFoto.querySelector('p').textContent = `${p.nombre} · ${marcaModelo(p)}${p.notaImagen ? " — " + p.notaImagen : ""}`;
         visorFoto.showModal();
         document.body.style.overflow = 'hidden';
     }
@@ -636,17 +637,7 @@ document.addEventListener('click', e => {
     revisar();
 })();
 
-/* Línea de pulso del inicio: se dibuja cuando entra en pantalla. */
 document.documentElement.classList.add("js");
-(function () {
-    const linea = document.querySelector(".pulse-line");
-    if (!linea) return;
-    if (!("IntersectionObserver" in window)) { linea.classList.add("is-visible"); return; }
-    const io = new IntersectionObserver((entradas) => {
-        if (entradas.some((e) => e.isIntersecting)) { linea.classList.add("is-visible"); io.disconnect(); }
-    }, { threshold: 0.6 });
-    io.observe(linea);
-})();
 
 /* --------------------------------------------------------------------------
    Medición (Google Analytics 4). Inactiva mientras GA4_ID esté vacío.
